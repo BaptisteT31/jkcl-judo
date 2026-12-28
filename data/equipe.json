@@ -1,12 +1,12 @@
 {
-  "photo_bandeau": "images/salut-dojo.webp?v=2612281222",
+  "photo_bandeau": "images/salut-dojo.webp?v=2612281237",
   "membres": [
     {
       "nom": "Vanessa Martin",
       "role": "Professeure",
       "discipline": "Judo",
       "niveau": "5e dan",
-      "photo": "images/vanessa-martin.webp?v=2612281222",
+      "photo": "images/vanessa-martin.webp?v=2612281237",
       "resume": "Judoka depuis l'âge de 7 ans, longtemps en 1re division. Championne du monde vétérans 2023 et 2024, championne d'Europe 2024."
     },
     {
@@ -14,7 +14,7 @@
       "role": "Professeur",
       "discipline": "Judo, ne-waza, jujitsu brésilien",
       "niveau": "7e dan",
-      "photo": "images/didier-bournhol.webp?v=2612281222",
+      "photo": "images/didier-bournhol.webp?v=2612281237",
       "resume": "Judoka depuis 1967, au club depuis 1992. Champion du monde vétérans, dernier titre en 2016 en Floride."
     },
     {
@@ -22,7 +22,7 @@
       "role": "Professeur",
       "discipline": "Judo, self-défense",
       "niveau": "6e dan",
-      "photo": "images/peter-klocker.webp?v=2612281222",
+      "photo": "images/peter-klocker.webp?v=2612281237",
       "resume": "Ancien officier de la police allemande, il y a formé les entraîneurs d'autodéfense pendant 10 ans."
     },
     {
@@ -38,7 +38,7 @@
       "role": "Encadrant",
       "discipline": "Judo, ju-jitsu",
       "niveau": "2e dan",
-      "photo": "images/jean-michel-pelet-2.webp?v=2612281222",
+      "photo": "images/jean-michel-pelet-2.webp?v=2612281237",
       "resume": "Prépare les judokas aux katas et aux passages de grades."
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "photo_bandeau": "images/entrainement-enfants.webp?v=2612281222",
+  "photo_bandeau": "images/entrainement-enfants.webp?v=2612281237",
   "tarifs_titre": "Tarifs 2026 / 2027",
   "tarifs": [
     {
@@ -39,28 +39,28 @@
   "documents": [
     {
       "nom": "Fiche d'inscription 2026 / 2027",
-      "fichier": "documents/fiche-inscription-2026-2027.pdf?v=2612281222",
-      "image": "images/doc-fiche-inscription.webp?v=2612281222"
+      "fichier": "documents/fiche-inscription-2026-2027.pdf?v=2612281237",
+      "image": "images/doc-fiche-inscription.webp?v=2612281237"
     },
     {
       "nom": "Questionnaire médical, mineurs",
-      "fichier": "documents/questionnaire-medical-mineurs.pdf?v=2612281222",
-      "image": "images/doc-questionnaire-mineurs.webp?v=2612281222"
+      "fichier": "documents/questionnaire-medical-mineurs.pdf?v=2612281237",
+      "image": "images/doc-questionnaire-mineurs.webp?v=2612281237"
     },
     {
       "nom": "Questionnaire médical, majeurs",
-      "fichier": "documents/questionnaire-medical-majeurs.pdf?v=2612281222",
-      "image": "images/doc-questionnaire-majeurs.webp?v=2612281222"
+      "fichier": "documents/questionnaire-medical-majeurs.pdf?v=2612281237",
+      "image": "images/doc-questionnaire-majeurs.webp?v=2612281237"
     },
     {
       "nom": "Attestation sur l'honneur, mineurs",
-      "fichier": "documents/attestation-mineurs.pdf?v=2612281222",
-      "image": "images/doc-attestation-mineurs.webp?v=2612281222"
+      "fichier": "documents/attestation-mineurs.pdf?v=2612281237",
+      "image": "images/doc-attestation-mineurs.webp?v=2612281237"
     },
     {
       "nom": "Attestation sur l'honneur, majeurs",
-      "fichier": "documents/attestation-majeurs.pdf?v=2612281222",
-      "image": "images/doc-attestation-majeurs.webp?v=2612281222"
+      "fichier": "documents/attestation-majeurs.pdf?v=2612281237",
+      "image": "images/doc-attestation-majeurs.webp?v=2612281237"
     }
   ]
 }

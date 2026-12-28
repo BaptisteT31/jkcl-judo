@@ -61,7 +61,8 @@ function footer(site) {
   $('footer').innerHTML = `${brand}
     <nav>${reseaux.map(([n, u]) => `<a href="${url(u)}" target="_blank" rel="noopener" class="social">${ICONES[n]}${n}</a>`).join('')}
       <a href="https://moncompte.ffjudo.com/" target="_blank" rel="noopener">Mon espace France Judo</a>
-      <a href="mentions-legales.html">Mentions légales</a></nav>`;
+      <a href="mentions-legales.html">Mentions légales</a></nav>
+    <a class="acces" href="admin/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Espace club</a>`;
 }
 
 // ===== Fenêtre photo / vidéo =====
