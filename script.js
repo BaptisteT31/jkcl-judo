@@ -108,7 +108,9 @@ function renderPlanning(p) {
     return `<div class="slot" style="${slotStyle(t.couleur)}"><b>${plage(c)}</b><strong>${esc(t.nom)}</strong><small>${esc(c.detail || t.public)}</small></div>`;
   };
 
-  $('saison').textContent = p.saison || '';
+  // La saison affichée change toute seule au 1er janvier : 2027 donne « 2027 / 2028 »
+  const an = new Date().getFullYear();
+  $('saison').textContent = `Saison ${an} / ${an + 1}`;
   $('planningNote').textContent = p.note || '';
   $('timetable').style.setProperty('--days', jours.length);
   $('timetable').innerHTML = '<div class="tt-head"></div>' + jours.map(j => `<div class="tt-head">${cap(j)}</div>`).join('')
