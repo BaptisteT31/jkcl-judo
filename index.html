@@ -6,14 +6,14 @@
   <title>JKCL, club de judo et ju-jitsu de L'Isle-Jourdain</title>
   <meta name="description" content="Judo, ju-jitsu et self-défense à L'Isle-Jourdain (Gers), dès 4 ans. Deux cours d'essai gratuits.">
   <meta property="og:title" content="JKCL, club de judo et ju-jitsu de L'Isle-Jourdain">
-  <meta property="og:image" content="images/salut-dojo.webp?v=2612281209">
+  <meta property="og:image" content="images/salut-dojo.webp?v=2612281214">
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#161617">
-  <link rel="icon" href="images/logo.png?v=2612281209">
+  <link rel="icon" href="images/logo.png?v=2612281214">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2612281209">
+  <link rel="stylesheet" href="style.css?v=2612281214">
 </head>
 <body data-page="accueil">
   <!-- Contenu : data/*.json. Menu et pied de page : script.js -->
@@ -72,18 +72,19 @@
       <div class="videos" id="videoList"></div>
     </section>
 
-    <section class="contact" id="contact">
-      <div>
-        <h2>Nous trouver</h2>
-        <div class="lieu">
-          <button class="dehors" id="dehors" hidden></button>
-          <div class="map"><iframe id="map" title="Plan pour venir au dojo" loading="lazy"></iframe></div>
+    <section class="contact" id="trouver">
+      <h2>Nous trouver</h2>
+      <div class="lieu">
+        <button class="dehors" id="dehors" hidden></button>
+        <div class="map"><iframe id="map" title="Plan pour venir au dojo" loading="lazy"></iframe></div>
+        <div class="lieu-bas">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7.5 7.5 0 0 0-7.5 7.5C4.5 15 12 22 12 22s7.5-7 7.5-12.5A7.5 7.5 0 0 0 12 2zm0 10.3a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6z"/></svg>
+          <p id="adresse"></p>
+          <a class="btn" id="mapLink" target="_blank" rel="noopener">Itinéraire</a>
         </div>
-        <a class="address" id="mapLink" target="_blank" rel="noopener"></a>
       </div>
-      <div>
-        <h2>Nous contacter</h2>
-        <div class="phones" id="phones"></div>
+      <div class="joindre" id="contact">
+        <div><h2>Nous contacter</h2><div class="phones" id="phones"></div></div>
         <form class="form" id="form" hidden>
           <label>Nom<input type="text" name="nom" autocomplete="name" required maxlength="80"></label>
           <label>E-mail<input type="email" name="email" autocomplete="email" required maxlength="120"></label>
@@ -97,6 +98,6 @@
   </main>
   <footer class="footer" id="footer"></footer>
   <noscript><p style="padding:6rem 1.5rem">Activez JavaScript pour afficher le site, ou appelez le club au 06 10 01 23 92.</p></noscript>
-  <script src="script.js?v=2612281209"></script>
+  <script src="script.js?v=2612281214"></script>
 </body>
 </html>

@@ -221,8 +221,8 @@ async function pageAccueil(site) {
   // Contact
   const q = encodeURIComponent(site.adresse_carte || site.adresse || '');
   $('map').src = `https://maps.google.com/maps?q=${q}&t=m&z=16&output=embed`;
-  $('mapLink').href = `https://www.google.com/maps/search/?api=1&query=${q}`;
-  $('mapLink').textContent = site.adresse || '';
+  $('mapLink').href = `https://www.google.com/maps/dir/?api=1&destination=${q}`;
+  $('adresse').textContent = site.adresse || '';
   if (url(site.photo_exterieur)) {
     $('dehors').hidden = false;
     $('dehors').innerHTML = `<img src="${url(site.photo_exterieur)}" alt="Le dojo vu de l'extérieur">${site.photo_exterieur_credit ? `<small>© ${esc(site.photo_exterieur_credit)}</small>` : ''}`;
