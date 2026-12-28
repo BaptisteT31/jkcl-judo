@@ -1,5 +1,5 @@
 {
-  "photo_bandeau": "images/babys-vanessa.webp?v=2612281221",
+  "photo_bandeau": "images/babys-vanessa.webp?v=2612281222",
   "accroche": "Judo loisir, compétition, ju-jitsu et self-défense. De 4 à 71 ans, sur le même tatami.",
   "histoire": [
     {
@@ -15,39 +15,39 @@
     {
       "annee": "2004",
       "texte": "Le club prend le virage de la compétition, jusqu'au niveau national.",
-      "image": "images/equipe-feminine.webp?v=2612281221"
+      "image": "images/equipe-feminine.webp?v=2612281222"
     },
     {
       "annee": "2016",
       "texte": "Didier Bournhol est champion du monde vétérans.",
-      "image": "images/didier-bournhol.webp?v=2612281221"
+      "image": "images/didier-bournhol.webp?v=2612281222"
     },
     {
       "annee": "2023",
       "texte": "Vanessa Martin est championne du monde vétérans, titre conservé en 2024.",
-      "image": "images/frise-vanessa-martin.webp?v=2612281221"
+      "image": "images/frise-vanessa-martin.webp?v=2612281222"
     },
     {
       "annee": "2026",
       "texte": "Après 20 ans de présidence, Thierry Meersman passe le relais à une nouvelle équipe.",
-      "image": "images/encadrement.webp?v=2612281221"
+      "image": "images/encadrement.webp?v=2612281222"
     }
   ],
   "vie": [
     {
       "titre": "Le Noël du judo",
       "texte": "Le Père Noël monte sur le tatami pour les plus jeunes, avant les vacances.",
-      "image": "images/noel-tatami.webp?v=2612281221"
+      "image": "images/noel-tatami.webp?v=2612281222"
     },
     {
       "titre": "La fête de fin de saison",
       "texte": "Démonstrations et remise des ceintures devant les familles.",
-      "image": "images/remise-ceinture.webp?v=2612281221"
+      "image": "images/remise-ceinture.webp?v=2612281222"
     },
     {
       "titre": "Les sorties",
       "texte": "Tournoi international d'Andorre, accrobranche, parcs… une sortie est proposée aux enfants chaque saison.",
-      "image": "images/equipe-competition.webp?v=2612281221"
+      "image": "images/equipe-competition.webp?v=2612281222"
     }
   ]
 }
