@@ -330,6 +330,22 @@ a.new:hover h3 { color: var(--red); }
   .member { grid-template-columns: 1fr; }
   .member-photo { min-height: 0; aspect-ratio: 1; }
 }
+/* ===== Ceinture de judo : titres de l'accueil et bandeau d'essai ===== */
+body[data-page=accueil] { --surpiqures: repeating-linear-gradient(rgba(70,0,8,0) 0 2px, rgba(70,0,8,.5) 2px 3px), repeating-linear-gradient(90deg, rgba(255,255,255,.07) 0 1px, transparent 1px 3px); }
+[data-page=accueil] .ceinture { position: relative; display: inline-block; padding-bottom: 1.5rem; margin-bottom: .9rem; }
+.ceinture::before { content: ""; position: absolute; left: 0; right: -1.6rem; bottom: 0; height: 14px; border-radius: 1px 3px 3px 1px; background: var(--surpiqures), linear-gradient(#e3152d, #c00018 55%, #98000f); box-shadow: 0 3px 6px rgba(0,0,0,.5); clip-path: inset(-2px 100% -10px 0); }
+.ceinture::after { content: ""; position: absolute; right: -.4rem; bottom: -32px; width: 84px; height: 52px; background: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 84 52%22%3E%3Cpath d=%22M34 14 L46 20 L25 49 L10 42z%22 fill=%22%23d0021b%22 stroke=%22%237d000d%22 stroke-width=%221%22/%3E%3Cpath d=%22M37 15.5L14 44M40 17L18 46M43 18.5L21.5 47.5%22 stroke=%22%238f0010%22 stroke-width=%22.9%22 fill=%22none%22/%3E%3Cpath d=%22M38 20 L50 14 L74 42 L59 49z%22 fill=%22%23d0021b%22 stroke=%22%237d000d%22 stroke-width=%221%22/%3E%3Cpath d=%22M41 18.5L62.5 47.5M44 17L66 46M47 15.5L70 44%22 stroke=%22%238f0010%22 stroke-width=%22.9%22 fill=%22none%22/%3E%3Cpath d=%22M29 6 Q42 -1 55 6 L58 20 Q42 29 26 20z%22 fill=%22%23d0021b%22 stroke=%22%237d000d%22 stroke-width=%221%22/%3E%3Cpath d=%22M29 9.5Q42 3 56 9.5M28 13Q42 7.5 57 13M27.5 16.5Q42 13 57.5 16.5M27 19.5Q42 21 57.5 19.5%22 stroke=%22%238f0010%22 stroke-width=%22.9%22 fill=%22none%22/%3E%3C/svg%3E") center/contain no-repeat; filter: drop-shadow(0 3px 4px rgba(0,0,0,.5)); transform: scale(0) rotate(-25deg); transform-origin: 50% 25%; }
+.ceinture.vu::before { clip-path: inset(-2px 0 -10px 0); transition: clip-path .9s cubic-bezier(.7, 0, .2, 1); }
+.ceinture.vu::after { transform: none; transition: transform .55s .75s cubic-bezier(.3, 1.7, .5, 1); }
+.plan-head .saison { margin-top: 1.5rem; }
+[data-page=accueil] .contact .ceinture { margin-bottom: 2.7rem; }
+@media (max-width: 760px) { [data-page=accueil] #actus .ceinture { margin-bottom: 1.9rem; } }
+[data-page=accueil] .band { position: relative; isolation: isolate; background: none; }
+[data-page=accueil] .band::before { content: ""; position: absolute; inset: 0; z-index: -1; background: repeating-linear-gradient(rgba(70,0,8,0) 0 9px, rgba(70,0,8,.3) 9px 10.5px, rgba(255,255,255,.07) 10.5px 11.5px), repeating-linear-gradient(90deg, rgba(0,0,0,.07) 0 1px, transparent 1px 4px), linear-gradient(#b80017, #d0021b 14%, #d0021b 86%, #a80014); box-shadow: 0 8px 24px rgba(0,0,0,.45); clip-path: inset(0 100% -30px 0); }
+[data-page=accueil] .band > * { opacity: 0; transform: translateX(-24px); }
+[data-page=accueil] .band.vu::before { clip-path: inset(0 0 -30px 0); transition: clip-path 1.1s cubic-bezier(.7, 0, .2, 1); }
+[data-page=accueil] .band.vu > * { opacity: 1; transform: none; transition: opacity .5s .6s, transform .5s .6s; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }

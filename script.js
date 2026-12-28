@@ -218,6 +218,16 @@ async function pageAccueil(site) {
     if (b) openOverlay(`<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0" title="Vidéo" allow="autoplay; encrypted-media; picture-in-picture; fullscreen"></iframe>`);
   });
 
+  // Ceinture rouge : se déroule sous les titres et sur le bandeau quand on arrive dessus
+  const noue = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('vu'); noue.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('main h2').forEach(h => {
+    const bandeau = h.closest('.band');
+    if (!bandeau) h.classList.add('ceinture');
+    noue.observe(bandeau || h);
+  });
+
   // Contact
   const q = encodeURIComponent(site.adresse_carte || site.adresse || '');
   $('map').src = `https://maps.google.com/maps?q=${q}&t=m&z=16&output=embed`;
