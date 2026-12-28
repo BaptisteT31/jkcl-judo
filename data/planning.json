@@ -1,0 +1,129 @@
+{
+  "saison": "Saison 2026 / 2027",
+  "note": "Samedi : le cours de 15h est maintenu selon les périodes de la saison.",
+  "cours": [
+    {
+      "nom": "Babys",
+      "public": "4 - 5 ans",
+      "couleur": "#f2c200"
+    },
+    {
+      "nom": "Mini-poussins",
+      "public": "6 - 7 ans",
+      "couleur": "#e8730c"
+    },
+    {
+      "nom": "Poussins / Benjamins",
+      "public": "8 - 11 ans",
+      "couleur": "#1f8a4c"
+    },
+    {
+      "nom": "Ados / Adultes",
+      "public": "dès 12 ans",
+      "couleur": "#d0021b"
+    },
+    {
+      "nom": "Adultes débutants",
+      "public": "session de 10 cours",
+      "couleur": "#1d5fb4"
+    },
+    {
+      "nom": "Self-défense",
+      "public": "dès 14 ans",
+      "couleur": "#6d3fa0"
+    }
+  ],
+  "creneaux": [
+    {
+      "jour": "lundi",
+      "debut": "17:30",
+      "fin": "18:30",
+      "cours": "Mini-poussins",
+      "detail": ""
+    },
+    {
+      "jour": "lundi",
+      "debut": "18:30",
+      "fin": "19:30",
+      "cours": "Poussins / Benjamins",
+      "detail": ""
+    },
+    {
+      "jour": "lundi",
+      "debut": "19:30",
+      "fin": "21:00",
+      "cours": "Ados / Adultes",
+      "detail": "Ne-waza puis randoris"
+    },
+    {
+      "jour": "mercredi",
+      "debut": "16:00",
+      "fin": "17:15",
+      "cours": "Mini-poussins",
+      "detail": ""
+    },
+    {
+      "jour": "mercredi",
+      "debut": "17:30",
+      "fin": "18:45",
+      "cours": "Poussins / Benjamins",
+      "detail": ""
+    },
+    {
+      "jour": "mercredi",
+      "debut": "19:00",
+      "fin": "20:30",
+      "cours": "Ados / Adultes",
+      "detail": ""
+    },
+    {
+      "jour": "jeudi",
+      "debut": "17:30",
+      "fin": "18:30",
+      "cours": "Poussins / Benjamins",
+      "detail": ""
+    },
+    {
+      "jour": "jeudi",
+      "debut": "18:30",
+      "fin": "20:30",
+      "cours": "Ados / Adultes",
+      "detail": "Prépa physique puis technique"
+    },
+    {
+      "jour": "samedi",
+      "debut": "10:00",
+      "fin": "10:45",
+      "cours": "Babys",
+      "detail": "4 ans"
+    },
+    {
+      "jour": "samedi",
+      "debut": "11:00",
+      "fin": "11:45",
+      "cours": "Babys",
+      "detail": "5 ans"
+    },
+    {
+      "jour": "samedi",
+      "debut": "14:30",
+      "fin": "16:00",
+      "cours": "Self-défense",
+      "detail": "dès janvier 2027"
+    },
+    {
+      "jour": "samedi",
+      "debut": "15:00",
+      "fin": "16:30",
+      "cours": "Ados / Adultes",
+      "detail": "Prépa compétition"
+    },
+    {
+      "jour": "samedi",
+      "debut": "16:00",
+      "fin": "",
+      "cours": "Adultes débutants",
+      "detail": ""
+    }
+  ]
+}

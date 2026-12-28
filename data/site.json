@@ -1,0 +1,19 @@
+{
+  "nom": "Judo Kodokan Club L'Islois",
+  "ville": "L'Isle-Jourdain",
+  "description": "Judo, ju-jitsu et self-défense à L'Isle-Jourdain (Gers), dès 4 ans. Deux cours d'essai gratuits.",
+  "adresse": "Dojo, derrière la salle polyvalente, 32600 L'Isle-Jourdain",
+  "adresse_carte": "Judo Ju-Jitsu Club L'Isle Jourdain, 32600 L'Isle-Jourdain",
+  "contacts": [
+    {
+      "nom": "Stéphan Abecassis",
+      "telephone": "06 10 01 23 92"
+    }
+  ],
+  "email": "",
+  "facebook": "https://www.facebook.com/groups/389808314441574/",
+  "instagram": "",
+  "boutique": "https://la-boutique-du-jkcl_draftbs2u54.dagoba.shop/",
+  "photo_exterieur": "images/dojo-exterieur.webp",
+  "photo_exterieur_credit": "Google, 2022"
+}

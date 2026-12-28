@@ -1,0 +1,567 @@
+{
+  "note": "Calendrier du comité du Gers, mis à jour le 21 septembre 2026. Vérifiez la date auprès du club avant de vous déplacer.",
+  "categories": [
+    {
+      "nom": "Mini-poussins",
+      "couleur": "#e8730c"
+    },
+    {
+      "nom": "Poussins",
+      "couleur": "#1f8a4c"
+    },
+    {
+      "nom": "Benjamins",
+      "couleur": "#0f7f8c"
+    },
+    {
+      "nom": "Minimes",
+      "couleur": "#1d5fb4"
+    },
+    {
+      "nom": "Cadets",
+      "couleur": "#6d3fa0"
+    },
+    {
+      "nom": "Juniors",
+      "couleur": "#b3246e"
+    },
+    {
+      "nom": "Séniors",
+      "couleur": "#d0021b"
+    },
+    {
+      "nom": "Vétérans",
+      "couleur": "#6f4423"
+    },
+    {
+      "nom": "Toutes catégories",
+      "couleur": "#f2c200"
+    },
+    {
+      "nom": "Grades et katas",
+      "couleur": "#5c6470"
+    }
+  ],
+  "dates": [
+    {
+      "date": "2026-10-11",
+      "fin": "",
+      "categorie": "Toutes catégories",
+      "categorie2": "",
+      "nom": "Tournoi par équipe de Condom",
+      "lieu": "Condom",
+      "label": "",
+      "infos": "Poussins, benjamins, minimes mixtes et cadets masculins"
+    },
+    {
+      "date": "2026-10-18",
+      "fin": "",
+      "categorie": "Cadets",
+      "categorie2": "",
+      "nom": "Tournoi des Cîmes cadets",
+      "lieu": "Tarbes",
+      "label": "Régional",
+      "infos": ""
+    },
+    {
+      "date": "2026-10-26",
+      "fin": "2026-10-28",
+      "categorie": "Minimes",
+      "categorie2": "",
+      "nom": "Stage CREPS minimes",
+      "lieu": "Toulouse",
+      "label": "",
+      "infos": ""
+    },
+    {
+      "date": "2026-11-07",
+      "fin": "",
+      "categorie": "Cadets",
+      "categorie2": "Séniors",
+      "nom": "Grand Prix Kyu de l'Ariège",
+      "lieu": "Lavelanet",
+      "label": "Grand Prix",
+      "infos": "Grand Prix JJB le 8 novembre"
+    },
+    {
+      "date": "2026-11-14",
+      "fin": "",
+      "categorie": "Benjamins",
+      "categorie2": "",
+      "nom": "Tournoi régional benjamins",
+      "lieu": "Aude",
+      "label": "Régional",
+      "infos": "À confirmer"
+    },
+    {
+      "date": "2026-11-22",
+      "fin": "",
+      "categorie": "Benjamins",
+      "categorie2": "",
+      "nom": "1re animation benjamins",
+      "lieu": "Vic-Fezensac",
+      "label": "",
+      "infos": "Pesée 8h30 - 9h00"
+    },
+    {
+      "date": "2026-11-22",
+      "fin": "",
+      "categorie": "Poussins",
+      "categorie2": "",
+      "nom": "1re animation poussins",
+      "lieu": "Vic-Fezensac",
+      "label": "",
+      "infos": "Pesée 10h00 - 10h30"
+    },
+    {
+      "date": "2026-11-22",
+      "fin": "",
+      "categorie": "Mini-poussins",
+      "categorie2": "",
+      "nom": "1re animation mini-poussins, 2e année",
+      "lieu": "Vic-Fezensac",
+      "label": "",
+      "infos": "Pesée 13h00 - 13h30"
+    },
+    {
+      "date": "2026-11-22",
+      "fin": "",
+      "categorie": "Séniors",
+      "categorie2": "",
+      "nom": "Tournoi des Cîmes séniors",
+      "lieu": "Tarbes",
+      "label": "Régional",
+      "infos": ""
+    },
+    {
+      "date": "2026-11-28",
+      "fin": "",
+      "categorie": "Juniors",
+      "categorie2": "",
+      "nom": "Tournoi national juniors",
+      "lieu": "Montech",
+      "label": "Label A",
+      "infos": "Ouvert aux cadets 2 et 3"
+    },
+    {
+      "date": "2026-11-29",
+      "fin": "",
+      "categorie": "Minimes",
+      "categorie2": "",
+      "nom": "Tournoi national minimes",
+      "lieu": "Montech",
+      "label": "Label A",
+      "infos": ""
+    },
+    {
+      "date": "2026-12-05",
+      "fin": "",
+      "categorie": "Cadets",
+      "categorie2": "",
+      "nom": "Tournoi excellence cadets",
+      "lieu": "Nîmes",
+      "label": "Excellence",
+      "infos": ""
+    },
+    {
+      "date": "2026-12-05",
+      "fin": "",
+      "categorie": "Cadets",
+      "categorie2": "Séniors",
+      "nom": "Grand Prix du Gers, ceintures de couleur",
+      "lieu": "Auch (Mouzon)",
+      "label": "Grand Prix",
+      "infos": ""
+    },
+    {
+      "date": "2026-12-06",
+      "fin": "",
+      "categorie": "Minimes",
+      "categorie2": "",
+      "nom": "Tournoi label A minimes",
+      "lieu": "Nîmes",
+      "label": "Label A",
+      "infos": ""
+    },
+    {
+      "date": "2026-12-06",
+      "fin": "",
+      "categorie": "Minimes",
+      "categorie2": "",
+      "nom": "Grand Prix du Gers minimes",
+      "lieu": "Auch (Mouzon)",
+      "label": "Régional",
+      "infos": "Sélection départementale"
+    },
+    {
+      "date": "2026-12-06",
+      "fin": "",
+      "categorie": "Grades et katas",
+      "categorie2": "",
+      "nom": "Coupe katas du Gers",
+      "lieu": "Auch (Mouzon)",
+      "label": "",
+      "infos": "Stage le matin"
+    },
+    {
+      "date": "2026-12-12",
+      "fin": "2026-12-13",
+      "categorie": "Grades et katas",
+      "categorie2": "",
+      "nom": "Passage de grades",
+      "lieu": "Toulouse",
+      "label": "",
+      "infos": "UV1/UV2 le 12, UV3 le 13"
+    },
+    {
+      "date": "2026-12-13",
+      "fin": "",
+      "categorie": "Toutes catégories",
+      "categorie2": "",
+      "nom": "Coupe de la ville de Valence",
+      "lieu": "Valence",
+      "label": "",
+      "infos": ""
+    },
+    {
+      "date": "2026-12-19",
+      "fin": "",
+      "categorie": "Minimes",
+      "categorie2": "",
+      "nom": "Tournoi label A minimes",
+      "lieu": "Toulouse",
+      "label": "Label A",
+      "infos": ""
+    },
+    {
+      "date": "2026-12-20",
+      "fin": "",
+      "categorie": "Cadets",
+      "categorie2": "",
+      "nom": "Tournoi excellence cadets espoirs",
+      "lieu": "Toulouse",
+      "label": "Excellence",
+      "infos": ""
+    },
+    {
+      "date": "2026-12-20",
+      "fin": "2026-12-22",
+      "categorie": "Minimes",
+      "categorie2": "",
+      "nom": "Stage CREPS minimes",
+      "lieu": "Toulouse",
+      "label": "",
+      "infos": ""
+    },
+    {
+      "date": "2027-01-09",
+      "fin": "",
+      "categorie": "Minimes",
+      "categorie2": "",
+      "nom": "Zone Ouest minimes",
+      "lieu": "Foix",
+      "label": "",
+      "infos": "9 ou 10 janvier, à confirmer. Sur sélection des comités"
+    },
+    {
+      "date": "2027-01-16",
+      "fin": "",
+      "categorie": "Séniors",
+      "categorie2": "",
+      "nom": "Grand Prix Kyu Haute-Garonne séniors",
+      "lieu": "Toulouse",
+      "label": "Grand Prix",
+      "infos": ""
+    },
+    {
+      "date": "2027-01-17",
+      "fin": "",
+      "categorie": "Cadets",
+      "categorie2": "",
+      "nom": "Grand Prix Kyu Haute-Garonne cadets",
+      "lieu": "Toulouse",
+      "label": "Grand Prix",
+      "infos": ""
+    },
+    {
+      "date": "2027-01-23",
+      "fin": "",
+      "categorie": "Benjamins",
+      "categorie2": "",
+      "nom": "Grand Prix du Gers benjamins",
+      "lieu": "Condom",
+      "label": "Régional",
+      "infos": ""
+    },
+    {
+      "date": "2027-01-24",
+      "fin": "",
+      "categorie": "Poussins",
+      "categorie2": "",
+      "nom": "2e animation poussins",
+      "lieu": "Condom",
+      "label": "",
+      "infos": ""
+    },
+    {
+      "date": "2027-01-24",
+      "fin": "",
+      "categorie": "Mini-poussins",
+      "categorie2": "",
+      "nom": "2e animation mini-poussins",
+      "lieu": "Condom",
+      "label": "",
+      "infos": ""
+    },
+    {
+      "date": "2027-01-30",
+      "fin": "",
+      "categorie": "Cadets",
+      "categorie2": "",
+      "nom": "Championnat Occitanie cadets, 1re division",
+      "lieu": "Mèze",
+      "label": "",
+      "infos": ""
+    },
+    {
+      "date": "2027-01-31",
+      "fin": "",
+      "categorie": "Minimes",
+      "categorie2": "",
+      "nom": "Coupe Occitanie minimes",
+      "lieu": "Mèze",
+      "label": "",
+      "infos": "Sur sélection de zone"
+    },
+    {
+      "date": "2027-02-08",
+      "fin": "2027-02-11",
+      "categorie": "Minimes",
+      "categorie2": "",
+      "nom": "Stage CREPS minimes",
+      "lieu": "Toulouse",
+      "label": "",
+      "infos": ""
+    },
+    {
+      "date": "2027-02-20",
+      "fin": "",
+      "categorie": "Juniors",
+      "categorie2": "",
+      "nom": "Championnat Occitanie juniors, 1re division",
+      "lieu": "Toulouse",
+      "label": "",
+      "infos": ""
+    },
+    {
+      "date": "2027-02-28",
+      "fin": "",
+      "categorie": "Benjamins",
+      "categorie2": "",
+      "nom": "Sélection départementale benjamins",
+      "lieu": "Montesquiou",
+      "label": "",
+      "infos": "Pesée 8h30 - 9h00"
+    },
+    {
+      "date": "2027-02-28",
+      "fin": "",
+      "categorie": "Poussins",
+      "categorie2": "",
+      "nom": "3e animation poussins",
+      "lieu": "Montesquiou",
+      "label": "",
+      "infos": "Pesée 10h00 - 10h30"
+    },
+    {
+      "date": "2027-02-28",
+      "fin": "",
+      "categorie": "Mini-poussins",
+      "categorie2": "",
+      "nom": "3e animation mini-poussins",
+      "lieu": "Montesquiou",
+      "label": "",
+      "infos": "Pesée 13h30 - 14h00"
+    },
+    {
+      "date": "2027-03-06",
+      "fin": "",
+      "categorie": "Benjamins",
+      "categorie2": "Minimes",
+      "nom": "Tournoi par équipe",
+      "lieu": "Toulouse",
+      "label": "",
+      "infos": ""
+    },
+    {
+      "date": "2027-03-13",
+      "fin": "",
+      "categorie": "Benjamins",
+      "categorie2": "",
+      "nom": "Zone Ouest benjamins",
+      "lieu": "Toulouse",
+      "label": "",
+      "infos": "Sur sélection des comités"
+    },
+    {
+      "date": "2027-03-14",
+      "fin": "",
+      "categorie": "Cadets",
+      "categorie2": "",
+      "nom": "Zone Ouest cadets, 2e et 3e division, et espoirs",
+      "lieu": "",
+      "label": "",
+      "infos": ""
+    },
+    {
+      "date": "2027-03-20",
+      "fin": "2027-03-21",
+      "categorie": "Grades et katas",
+      "categorie2": "",
+      "nom": "Passage de grades UV1 et UV2",
+      "lieu": "Toulouse",
+      "label": "",
+      "infos": "UV1/UV2 le 20, UV3 le 21"
+    },
+    {
+      "date": "2027-03-20",
+      "fin": "2027-03-21",
+      "categorie": "Minimes",
+      "categorie2": "",
+      "nom": "Coupe de France individuelle minimes",
+      "lieu": "",
+      "label": "",
+      "infos": ""
+    },
+    {
+      "date": "2027-04-03",
+      "fin": "",
+      "categorie": "Séniors",
+      "categorie2": "",
+      "nom": "Zone Ouest séniors, 3e division",
+      "lieu": "Toulouse",
+      "label": "",
+      "infos": "Organisation Gers et Hautes-Pyrénées"
+    },
+    {
+      "date": "2027-04-05",
+      "fin": "2027-04-07",
+      "categorie": "Minimes",
+      "categorie2": "",
+      "nom": "Stage CREPS minimes",
+      "lieu": "Rodez",
+      "label": "",
+      "infos": ""
+    },
+    {
+      "date": "2027-04-07",
+      "fin": "2027-04-09",
+      "categorie": "Séniors",
+      "categorie2": "",
+      "nom": "Championnat de France militaire",
+      "lieu": "Fleurance",
+      "label": "National",
+      "infos": ""
+    },
+    {
+      "date": "2027-04-17",
+      "fin": "2027-04-18",
+      "categorie": "Minimes",
+      "categorie2": "",
+      "nom": "Coupe de France par équipe de département",
+      "lieu": "Villebon",
+      "label": "",
+      "infos": "Sur sélection des comités"
+    },
+    {
+      "date": "2027-04-24",
+      "fin": "",
+      "categorie": "Benjamins",
+      "categorie2": "",
+      "nom": "Critérium Occitanie benjamins",
+      "lieu": "Toulouse",
+      "label": "",
+      "infos": "Sur sélection de zone"
+    },
+    {
+      "date": "2027-04-25",
+      "fin": "",
+      "categorie": "Toutes catégories",
+      "categorie2": "",
+      "nom": "Coupe de la ville de Mirande",
+      "lieu": "Mirande",
+      "label": "",
+      "infos": ""
+    },
+    {
+      "date": "2027-04-25",
+      "fin": "",
+      "categorie": "Séniors",
+      "categorie2": "",
+      "nom": "Championnat Occitanie séniors, 2e et 3e division",
+      "lieu": "Toulouse",
+      "label": "",
+      "infos": ""
+    },
+    {
+      "date": "2027-05-01",
+      "fin": "",
+      "categorie": "Toutes catégories",
+      "categorie2": "",
+      "nom": "Coupe de la ville du Houga",
+      "lieu": "Le Houga",
+      "label": "",
+      "infos": ""
+    },
+    {
+      "date": "2027-05-08",
+      "fin": "",
+      "categorie": "Vétérans",
+      "categorie2": "",
+      "nom": "Master d'Artagnan",
+      "lieu": "Auch",
+      "label": "",
+      "infos": ""
+    },
+    {
+      "date": "2027-05-15",
+      "fin": "",
+      "categorie": "Toutes catégories",
+      "categorie2": "",
+      "nom": "Tournoi des d'Artagnettes",
+      "lieu": "La Réthourie",
+      "label": "",
+      "infos": "13h30, journée des féminines"
+    },
+    {
+      "date": "2027-05-15",
+      "fin": "",
+      "categorie": "Toutes catégories",
+      "categorie2": "",
+      "nom": "Grand Prix du Lot",
+      "lieu": "Cahors",
+      "label": "Grand Prix",
+      "infos": "Des minimes aux vétérans"
+    },
+    {
+      "date": "2027-05-22",
+      "fin": "2027-05-23",
+      "categorie": "Grades et katas",
+      "categorie2": "",
+      "nom": "Passage de grades",
+      "lieu": "Toulouse",
+      "label": "",
+      "infos": "UV1/UV2 le 22, UV3 le 23"
+    },
+    {
+      "date": "2027-05-30",
+      "fin": "",
+      "categorie": "Toutes catégories",
+      "categorie2": "",
+      "nom": "Coupe de la ville d'Eauze",
+      "lieu": "Eauze",
+      "label": "",
+      "infos": ""
+    }
+  ]
+}

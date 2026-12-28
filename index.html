@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JKCL, club de judo et ju-jitsu de L'Isle-Jourdain</title>
+  <meta name="description" content="Judo, ju-jitsu et self-défense à L'Isle-Jourdain (Gers), dès 4 ans. Deux cours d'essai gratuits.">
+  <meta property="og:title" content="JKCL, club de judo et ju-jitsu de L'Isle-Jourdain">
+  <meta property="og:image" content="images/salut-dojo.webp">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#161617">
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="accueil">
+  <!-- Contenu : data/*.json. Menu et pied de page : script.js -->
+  <header class="nav" id="nav"></header>
+  <main>
+    <section class="hero" id="accueil">
+      <div id="heroImgs"></div>
+      <div class="hero-content">
+        <h1><span data-k="titre"></span> <span class="sub" data-k="sous_titre"></span></h1>
+        <div class="actions">
+          <a href="#contact" class="btn">Essai gratuit</a>
+          <a href="#planning" class="btn btn-ghost">Voir le planning</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cours">
+      <div class="head"><h2>Les cours</h2></div>
+      <div class="courses" id="courses"></div>
+    </section>
+
+    <section class="section" id="actus">
+      <div class="head"><h2>Actualités</h2><a class="more" id="fbLink" target="_blank" rel="noopener">Tout suivre sur Facebook</a></div>
+      <div class="news" id="news"></div>
+    </section>
+
+    <section class="section" id="planning">
+      <div class="head"><h2>Planning</h2><p class="head-note" id="saison"></p></div>
+      <div class="switch" id="planChoix" role="group" aria-label="Choisir le planning">
+        <button data-p="planCours" aria-pressed="true">Cours</button><button data-p="planCompet" aria-pressed="false">Compétitions</button>
+      </div>
+      <div id="planCours">
+      <div class="timetable" id="timetable"></div>
+      <div class="agenda" id="agenda"></div>
+      <p class="fine" id="planningNote"></p>
+      </div>
+      <div id="planCompet" hidden>
+        <div class="tri"><select id="catChoix" aria-label="Catégorie"></select><button class="btn btn-sm btn-ghost" id="passees"></button></div>
+        <div id="mois"></div>
+        <p class="fine" id="competNote"></p>
+      </div>
+    </section>
+
+    <section class="band" id="essai">
+      <div><h2 data-k="essai_titre"></h2><p data-k="essai_texte"></p></div>
+      <a href="#contact" class="btn btn-white">Nous appeler</a>
+    </section>
+
+    <section class="section flush" id="galerie">
+      <div class="head"><h2>En images</h2></div>
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section class="section" id="videos" hidden>
+      <div class="head"><h2>Vidéos</h2></div>
+      <div class="videos" id="videoList"></div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div>
+        <h2>Nous trouver</h2>
+        <div class="map"><iframe id="map" title="Carte du dojo" loading="lazy"></iframe></div>
+        <div class="venir">
+          <button class="dehors" id="dehors" hidden></button>
+          <a class="address" id="mapLink" target="_blank" rel="noopener"></a>
+        </div>
+      </div>
+      <div>
+        <h2>Nous contacter</h2>
+        <div class="phones" id="phones"></div>
+        <form class="form" id="form" hidden>
+          <label>Nom<input type="text" name="nom" autocomplete="name" required maxlength="80"></label>
+          <label>E-mail<input type="email" name="email" autocomplete="email" required maxlength="120"></label>
+          <label>Message<textarea name="message" rows="4" required maxlength="3000"></textarea></label>
+          <label class="hp" aria-hidden="true">Ne pas remplir<input type="text" name="site" tabindex="-1" autocomplete="off"></label>
+          <button type="submit" class="btn">Envoyer</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer" id="footer"></footer>
+  <noscript><p style="padding:6rem 1.5rem">Activez JavaScript pour afficher le site, ou appelez le club au 06 10 01 23 92.</p></noscript>
+  <script src="script.js"></script>
+</body>
+</html>

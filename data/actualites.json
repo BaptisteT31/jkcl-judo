@@ -1,0 +1,32 @@
+{
+  "liste": [
+    {
+      "date": "2026-12-20",
+      "titre": "Helena sur le podium à Toulouse",
+      "texte": "2e en cadettes -63 kg au tournoi label A excellence.",
+      "image": "images/salut-dojo.webp",
+      "lien": ""
+    },
+    {
+      "date": "2026-12-19",
+      "titre": "Le Père Noël au dojo",
+      "texte": "Cours collectif des babys, photos et goûter avec les parents.",
+      "image": "images/noel-tatami.webp",
+      "lien": ""
+    },
+    {
+      "date": "2026-12-12",
+      "titre": "Une nouvelle ceinture noire",
+      "texte": "Félicitations à Helena, ceinture noire de judo.",
+      "image": "images/dojo-ceremonie.webp",
+      "lien": ""
+    },
+    {
+      "date": "2026-10-23",
+      "titre": "Olivier, champion d'Europe",
+      "texte": "Olivier Finkelstein décroche l'or européen chez les vétérans.",
+      "image": "images/champion-europe-2026.webp",
+      "lien": ""
+    }
+  ]
+}

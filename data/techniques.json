@@ -1,0 +1,562 @@
+{
+  "photo_bandeau": "images/dojo-ceremonie.webp",
+  "intro": "Choisissez une ceinture, puis touchez une technique pour voir la réponse.",
+  "note": "Clés et étranglements : uniquement au dojo, avec un professeur. Certaines techniques sont interdites en compétition selon l'âge.",
+  "ceintures": [
+    {
+      "nom": "Jaune",
+      "couleur": "#f2c200",
+      "objectif": "Je sais chuter, projeter un partenaire qui avance, recule ou se déplace, et l'immobiliser au sol.",
+      "kata": "Kodomo-no-kata, niveaux 1 et 2",
+      "fiche": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:efca27c6-1e50-4f47-89d1-5642bb1f6b82",
+      "techniques": [
+        {
+          "nom": "Ushiro-ukemi",
+          "famille": "chute",
+          "texte": "Chute arrière."
+        },
+        {
+          "nom": "Yoko-ukemi",
+          "famille": "chute",
+          "texte": "Chute sur le côté."
+        },
+        {
+          "nom": "Mae-mawari-ukemi",
+          "famille": "chute",
+          "texte": "Chute avant roulée."
+        },
+        {
+          "nom": "O-soto-otoshi",
+          "famille": "debout",
+          "texte": "Grand renversement extérieur : la jambe se pose derrière Uke, qui bascule en arrière."
+        },
+        {
+          "nom": "De-ashi-barai",
+          "famille": "debout",
+          "texte": "Balayage du pied qui avance, au moment où il se pose."
+        },
+        {
+          "nom": "Uki-goshi",
+          "famille": "debout",
+          "texte": "Hanche flottante : rotation rapide, Uke tourne autour de la hanche."
+        },
+        {
+          "nom": "Seoi-otoshi",
+          "famille": "debout",
+          "texte": "Renversement par l'épaule, en descendant sous Uke."
+        },
+        {
+          "nom": "O-soto-gari",
+          "famille": "debout",
+          "texte": "Grand fauchage extérieur : la jambe fauche celle d'Uke par l'arrière."
+        },
+        {
+          "nom": "Ko-soto-gari",
+          "famille": "debout",
+          "texte": "Petit fauchage extérieur, avec le pied, derrière le talon d'Uke."
+        },
+        {
+          "nom": "O-goshi",
+          "famille": "debout",
+          "texte": "Grande hanche : le bras ceinture la taille, Uke est chargé sur la hanche."
+        },
+        {
+          "nom": "Tai-otoshi",
+          "famille": "debout",
+          "texte": "Renversement du corps : la jambe tendue barre Uke, les bras l'entraînent vers l'avant."
+        },
+        {
+          "nom": "Uki-otoshi",
+          "famille": "debout",
+          "texte": "Chute flottante : Uke est projeté par la seule action des bras."
+        },
+        {
+          "nom": "Kuzure-gesa-gatame",
+          "famille": "sol",
+          "texte": "Contrôle latéral, variante : le bras passe sous l'aisselle d'Uke."
+        },
+        {
+          "nom": "Yoko-shiho-gatame",
+          "famille": "sol",
+          "texte": "Contrôle par le côté, perpendiculaire à Uke."
+        },
+        {
+          "nom": "Tori",
+          "famille": "mot",
+          "texte": "Celui qui fait la technique."
+        },
+        {
+          "nom": "Uke",
+          "famille": "mot",
+          "texte": "Celui qui la subit."
+        },
+        {
+          "nom": "Hajime",
+          "famille": "mot",
+          "texte": "Commencez."
+        },
+        {
+          "nom": "Matte",
+          "famille": "mot",
+          "texte": "Arrêtez."
+        },
+        {
+          "nom": "Soremade",
+          "famille": "mot",
+          "texte": "C'est terminé."
+        },
+        {
+          "nom": "Otoshi",
+          "famille": "mot",
+          "texte": "Renversement."
+        },
+        {
+          "nom": "Gesa",
+          "famille": "mot",
+          "texte": "En travers, en écharpe."
+        },
+        {
+          "nom": "Shiho",
+          "famille": "mot",
+          "texte": "Quatre points d'appui."
+        }
+      ]
+    },
+    {
+      "nom": "Orange",
+      "couleur": "#e8730c",
+      "objectif": "Je sais déplacer Uke en cercle et enchaîner : avant puis arrière, droite puis gauche.",
+      "kata": "Kodomo-no-kata, niveaux 3 et 4",
+      "fiche": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:60be3861-deaf-402d-bf7b-2e701c079af4",
+      "techniques": [
+        {
+          "nom": "Koshi-guruma",
+          "famille": "debout",
+          "texte": "Roue autour de la hanche : le bras entoure la nuque d'Uke."
+        },
+        {
+          "nom": "Kubi-nage",
+          "famille": "debout",
+          "texte": "Projection par le cou."
+        },
+        {
+          "nom": "Seoi-nage",
+          "famille": "debout",
+          "texte": "Projection sur l'épaule, Uke est chargé sur le dos."
+        },
+        {
+          "nom": "Tsurikomi-goshi",
+          "famille": "debout",
+          "texte": "Hanche avec traction vers le haut : la main au revers soulève Uke."
+        },
+        {
+          "nom": "Ko-uchi-gari",
+          "famille": "debout",
+          "texte": "Petit fauchage intérieur, avec le pied, derrière le talon d'Uke."
+        },
+        {
+          "nom": "Okuri-ashi-harai",
+          "famille": "debout",
+          "texte": "Balayage des deux pieds pendant un déplacement latéral."
+        },
+        {
+          "nom": "Hiza-guruma",
+          "famille": "debout",
+          "texte": "Roue autour du genou, bloqué avec la plante du pied."
+        },
+        {
+          "nom": "Ashi-guruma",
+          "famille": "debout",
+          "texte": "Roue autour de la jambe, tendue en travers d'Uke."
+        },
+        {
+          "nom": "Sasae-tsurikomi-ashi",
+          "famille": "debout",
+          "texte": "Blocage de la cheville avec traction vers le haut."
+        },
+        {
+          "nom": "O-uchi-gari",
+          "famille": "debout",
+          "texte": "Grand fauchage intérieur : la jambe fauche celle d'Uke par l'intérieur."
+        },
+        {
+          "nom": "Kami-shiho-gatame",
+          "famille": "sol",
+          "texte": "Contrôle par la tête, bras le long du corps d'Uke."
+        },
+        {
+          "nom": "Kuzure-kami-shiho-gatame",
+          "famille": "sol",
+          "texte": "Contrôle par la tête, variante avec un bras d'Uke contrôlé."
+        },
+        {
+          "nom": "Tate-shiho-gatame",
+          "famille": "sol",
+          "texte": "Contrôle à califourchon."
+        },
+        {
+          "nom": "Hon-kesa-gatame",
+          "famille": "sol",
+          "texte": "Contrôle latéral de base : un bras autour de la tête, l'autre tient le bras."
+        },
+        {
+          "nom": "O",
+          "famille": "mot",
+          "texte": "Grand."
+        },
+        {
+          "nom": "Ko",
+          "famille": "mot",
+          "texte": "Petit."
+        },
+        {
+          "nom": "Soto",
+          "famille": "mot",
+          "texte": "Extérieur."
+        },
+        {
+          "nom": "Uchi",
+          "famille": "mot",
+          "texte": "Intérieur."
+        },
+        {
+          "nom": "Hiza",
+          "famille": "mot",
+          "texte": "Genou."
+        },
+        {
+          "nom": "Seoi",
+          "famille": "mot",
+          "texte": "Porter sur le dos."
+        },
+        {
+          "nom": "Ashi",
+          "famille": "mot",
+          "texte": "Pied, jambe."
+        },
+        {
+          "nom": "Barai",
+          "famille": "mot",
+          "texte": "Balayage."
+        },
+        {
+          "nom": "Gari",
+          "famille": "mot",
+          "texte": "Fauchage."
+        },
+        {
+          "nom": "Gatame",
+          "famille": "mot",
+          "texte": "Contrôle."
+        }
+      ]
+    },
+    {
+      "nom": "Verte",
+      "couleur": "#1f8a4c",
+      "objectif": "Je sais bloquer et contrer, doubler une attaque après une esquive, et feinter.",
+      "kata": "Kodomo-no-kata, niveaux 5 à 7. Initiation au Nage-no-kata",
+      "fiche": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:163624e8-50c0-4c0d-b83a-f6115989e39a",
+      "techniques": [
+        {
+          "nom": "Hane-goshi",
+          "famille": "debout",
+          "texte": "Hanche percutée : la jambe pliée soulève Uke avec la hanche."
+        },
+        {
+          "nom": "Uchi-mata",
+          "famille": "debout",
+          "texte": "Fauchage par l'intérieur de la cuisse."
+        },
+        {
+          "nom": "Sode-tsurikomi-goshi",
+          "famille": "debout",
+          "texte": "Hanche avec traction, en tenant la manche."
+        },
+        {
+          "nom": "Ko-soto-gake",
+          "famille": "debout",
+          "texte": "Petit accrochage extérieur."
+        },
+        {
+          "nom": "Harai-goshi",
+          "famille": "debout",
+          "texte": "Balayage de la hanche : la jambe balaie les cuisses d'Uke."
+        },
+        {
+          "nom": "Tani-otoshi",
+          "famille": "debout",
+          "texte": "Chute dans la vallée : Tori se laisse tomber derrière Uke, jambe tendue."
+        },
+        {
+          "nom": "Kata-gatame",
+          "famille": "sol",
+          "texte": "Contrôle par l'épaule : la tête et un bras d'Uke sont enserrés."
+        },
+        {
+          "nom": "Ushiro-kesa-gatame",
+          "famille": "sol",
+          "texte": "Contrôle latéral inversé, dos tourné vers la tête d'Uke."
+        },
+        {
+          "nom": "Makura-kesa-gatame",
+          "famille": "sol",
+          "texte": "Contrôle latéral, la cuisse sert d'oreiller sous la tête d'Uke."
+        },
+        {
+          "nom": "Goshi",
+          "famille": "mot",
+          "texte": "Hanche."
+        },
+        {
+          "nom": "Sutemi",
+          "famille": "mot",
+          "texte": "Sacrifice : Tori se laisse tomber pour projeter."
+        },
+        {
+          "nom": "Sode",
+          "famille": "mot",
+          "texte": "Manche."
+        },
+        {
+          "nom": "Eri",
+          "famille": "mot",
+          "texte": "Revers, col."
+        },
+        {
+          "nom": "Randori",
+          "famille": "mot",
+          "texte": "Exercice libre, souple."
+        },
+        {
+          "nom": "Uchi-komi",
+          "famille": "mot",
+          "texte": "Répétition de l'entrée d'une technique."
+        }
+      ]
+    },
+    {
+      "nom": "Bleue",
+      "couleur": "#1d5fb4",
+      "objectif": "Je sais contrer, feinter, et passer de la projection au sol avec clés et étranglements.",
+      "kata": "Nage-no-kata : les deux premières techniques des trois premières séries",
+      "fiche": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:e1e856f8-1ef1-456a-a1bd-2a1cb3eeb161",
+      "techniques": [
+        {
+          "nom": "Te-guruma",
+          "famille": "debout",
+          "texte": "Roue par les mains, aussi appelée Sukui-nage."
+        },
+        {
+          "nom": "Kata-guruma",
+          "famille": "debout",
+          "texte": "Roue autour des épaules."
+        },
+        {
+          "nom": "Sumi-gaeshi",
+          "famille": "debout",
+          "texte": "Renversement dans l'angle, en se laissant tomber en arrière."
+        },
+        {
+          "nom": "Ushiro-goshi",
+          "famille": "debout",
+          "texte": "Hanche arrière : contre, Uke est soulevé par derrière."
+        },
+        {
+          "nom": "Tomoe-nage",
+          "famille": "debout",
+          "texte": "Projection en cercle : pied sur le ventre, Tori roule sur le dos."
+        },
+        {
+          "nom": "Soto-makikomi",
+          "famille": "debout",
+          "texte": "Enroulement extérieur : Tori enroule le bras d'Uke et l'entraîne."
+        },
+        {
+          "nom": "Gyaku-juji-jime",
+          "famille": "sol",
+          "texte": "Étranglement croisé, paumes vers soi."
+        },
+        {
+          "nom": "Nami-juji-jime",
+          "famille": "sol",
+          "texte": "Étranglement croisé, dos des mains vers soi."
+        },
+        {
+          "nom": "Kata-te-jime",
+          "famille": "sol",
+          "texte": "Étranglement d'une main."
+        },
+        {
+          "nom": "Sankaku-jime",
+          "famille": "sol",
+          "texte": "Étranglement en triangle, avec les jambes."
+        },
+        {
+          "nom": "Hadaka-jime",
+          "famille": "sol",
+          "texte": "Étranglement à mains nues, par derrière."
+        },
+        {
+          "nom": "Okuri-eri-jime",
+          "famille": "sol",
+          "texte": "Étranglement par les revers, par derrière."
+        },
+        {
+          "nom": "Ude-garami",
+          "famille": "sol",
+          "texte": "Clé de bras enroulée, bras plié."
+        },
+        {
+          "nom": "Ude-hishigi-juji-gatame",
+          "famille": "sol",
+          "texte": "Clé de bras en croix, bras tendu entre les cuisses."
+        },
+        {
+          "nom": "Shido",
+          "famille": "mot",
+          "texte": "Pénalité."
+        },
+        {
+          "nom": "Hansokumake",
+          "famille": "mot",
+          "texte": "Disqualification."
+        },
+        {
+          "nom": "Makikomi",
+          "famille": "mot",
+          "texte": "Enroulement."
+        },
+        {
+          "nom": "Tsurikomi",
+          "famille": "mot",
+          "texte": "Tirer en soulevant."
+        },
+        {
+          "nom": "Jime",
+          "famille": "mot",
+          "texte": "Étranglement."
+        }
+      ]
+    },
+    {
+      "nom": "Marron",
+      "couleur": "#6f4423",
+      "objectif": "Je maîtrise ma technique favorite, je contre et je sais diriger ou arbitrer un exercice.",
+      "kata": "Nage-no-kata, avec le cérémonial",
+      "fiche": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:cd415cd0-0137-4244-b33d-f2ad14c91048",
+      "techniques": [
+        {
+          "nom": "Utsuri-goshi",
+          "famille": "debout",
+          "texte": "Hanche déplacée : contre, Uke est soulevé puis repris sur l'autre hanche."
+        },
+        {
+          "nom": "Kibisu-gaeshi",
+          "famille": "debout",
+          "texte": "Renversement par le talon."
+        },
+        {
+          "nom": "Kuchiki-taoshi",
+          "famille": "debout",
+          "texte": "Renversement en saisissant une jambe."
+        },
+        {
+          "nom": "Yoko-guruma",
+          "famille": "debout",
+          "texte": "Roue sur le côté, en sacrifice."
+        },
+        {
+          "nom": "Harai-tsurikomi-ashi",
+          "famille": "debout",
+          "texte": "Balayage du pied avec traction vers le haut."
+        },
+        {
+          "nom": "Morote-gari",
+          "famille": "debout",
+          "texte": "Fauchage des deux jambes avec les mains."
+        },
+        {
+          "nom": "Ura-nage",
+          "famille": "debout",
+          "texte": "Projection vers l'arrière, Uke est ceinturé."
+        },
+        {
+          "nom": "Ude-hishigi-waki-gatame",
+          "famille": "sol",
+          "texte": "Clé de bras contrôlée par l'aisselle."
+        },
+        {
+          "nom": "Ude-hishigi-hiza-gatame",
+          "famille": "sol",
+          "texte": "Clé de bras contrôlée par le genou."
+        },
+        {
+          "nom": "Ude-hishigi-ude-gatame",
+          "famille": "sol",
+          "texte": "Clé de bras contrôlée par les bras."
+        },
+        {
+          "nom": "Ude-hishigi-hara-gatame",
+          "famille": "sol",
+          "texte": "Clé de bras contrôlée par le ventre."
+        },
+        {
+          "nom": "Kata-ha-jime",
+          "famille": "sol",
+          "texte": "Étranglement par derrière en contrôlant une épaule."
+        },
+        {
+          "nom": "Juji",
+          "famille": "mot",
+          "texte": "Croix."
+        },
+        {
+          "nom": "Ude",
+          "famille": "mot",
+          "texte": "Bras."
+        },
+        {
+          "nom": "Waki",
+          "famille": "mot",
+          "texte": "Aisselle."
+        },
+        {
+          "nom": "Hara",
+          "famille": "mot",
+          "texte": "Ventre."
+        },
+        {
+          "nom": "Yoko",
+          "famille": "mot",
+          "texte": "Côté."
+        },
+        {
+          "nom": "Atemi",
+          "famille": "mot",
+          "texte": "Coup frappé."
+        },
+        {
+          "nom": "Okuri",
+          "famille": "mot",
+          "texte": "Envoyer, accompagner."
+        },
+        {
+          "nom": "Shime",
+          "famille": "mot",
+          "texte": "Étranglement."
+        },
+        {
+          "nom": "Kansetsu",
+          "famille": "mot",
+          "texte": "Articulation."
+        },
+        {
+          "nom": "Tokui-waza",
+          "famille": "mot",
+          "texte": "Technique favorite."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "photo_bandeau": "images/champion-europe-2026.webp",
+  "resultats": [
+    {
+      "annee": "2026",
+      "judoka": "Olivier Finkelstein",
+      "competition": "Championnat d'Europe vétérans",
+      "lieu": "Portimão",
+      "categorie": "-60 kg",
+      "place": "1"
+    },
+    {
+      "annee": "2026",
+      "judoka": "Vanessa Martin",
+      "competition": "Championnat du monde vétérans",
+      "lieu": "Sarajevo",
+      "categorie": "",
+      "place": "3"
+    },
+    {
+      "annee": "2026",
+      "judoka": "Helena",
+      "competition": "Tournoi label A excellence, cadettes",
+      "lieu": "Toulouse",
+      "categorie": "-63 kg",
+      "place": "2"
+    },
+    {
+      "annee": "2026",
+      "judoka": "Lana",
+      "competition": "Tournoi label A, minimes",
+      "lieu": "Toulouse",
+      "categorie": "-44 kg",
+      "place": "2"
+    },
+    {
+      "annee": "2026",
+      "judoka": "Camille",
+      "competition": "Tournoi label A, minimes",
+      "lieu": "Toulouse",
+      "categorie": "-48 kg",
+      "place": "3"
+    },
+    {
+      "annee": "2025",
+      "judoka": "Helena",
+      "competition": "Grande finale Occitanie, minimes",
+      "lieu": "Mèze",
+      "categorie": "",
+      "place": "1"
+    },
+    {
+      "annee": "2024",
+      "judoka": "Vanessa Martin",
+      "competition": "Championnat du monde vétérans",
+      "lieu": "Las Vegas",
+      "categorie": "-57 kg",
+      "place": "1"
+    },
+    {
+      "annee": "2024",
+      "judoka": "Vanessa Martin",
+      "competition": "Championnat d'Europe vétérans",
+      "lieu": "Sarajevo",
+      "categorie": "-57 kg",
+      "place": "1"
+    },
+    {
+      "annee": "2024",
+      "judoka": "Helena",
+      "competition": "Grande finale Occitanie, benjamines",
+      "lieu": "Mèze",
+      "categorie": "",
+      "place": "2"
+    },
+    {
+      "annee": "2024",
+      "judoka": "Lana",
+      "competition": "Grande finale Occitanie, benjamines",
+      "lieu": "Mèze",
+      "categorie": "",
+      "place": "3"
+    },
+    {
+      "annee": "2024",
+      "judoka": "Lana",
+      "competition": "Occitanie zone Ouest, benjamines",
+      "lieu": "Tarbes",
+      "categorie": "",
+      "place": "1"
+    },
+    {
+      "annee": "2024",
+      "judoka": "Maxence",
+      "competition": "Occitanie zone Ouest, benjamins",
+      "lieu": "Tarbes",
+      "categorie": "-34 kg",
+      "place": "1"
+    },
+    {
+      "annee": "2024",
+      "judoka": "Antonine",
+      "competition": "Zone Ouest cadettes",
+      "lieu": "Toulouse",
+      "categorie": "",
+      "place": "2"
+    },
+    {
+      "annee": "2023",
+      "judoka": "Vanessa Martin",
+      "competition": "Championnat du monde vétérans",
+      "lieu": "Abu Dhabi",
+      "categorie": "-57 kg",
+      "place": "1"
+    },
+    {
+      "annee": "2023",
+      "judoka": "Thierry Meersman",
+      "competition": "Tournoi Eurométropole masters",
+      "lieu": "Mouvaux",
+      "categorie": "-73 kg",
+      "place": "3"
+    },
+    {
+      "annee": "2023",
+      "judoka": "Richard Roux",
+      "competition": "Championnat du monde vétérans",
+      "lieu": "Abu Dhabi",
+      "categorie": "-73 kg",
+      "place": "5"
+    },
+    {
+      "annee": "2023",
+      "judoka": "Thierry Meersman",
+      "competition": "Championnat du monde vétérans",
+      "lieu": "Abu Dhabi",
+      "categorie": "-73 kg",
+      "place": "7"
+    },
+    {
+      "annee": "2022",
+      "judoka": "Stéphan Abecassis",
+      "competition": "Grand prix Occitanie",
+      "lieu": "Auch",
+      "categorie": "-90 kg",
+      "place": "2"
+    },
+    {
+      "annee": "2019",
+      "judoka": "Stéphan Abecassis",
+      "competition": "Championnat de France masters FSGT",
+      "lieu": "Gardanne",
+      "categorie": "-90 kg",
+      "place": "1"
+    },
+    {
+      "annee": "2018",
+      "judoka": "Thierry Meersman",
+      "competition": "Championnat de France masters FSGT",
+      "lieu": "Montreuil",
+      "categorie": "-73 kg",
+      "place": "1"
+    },
+    {
+      "annee": "2017",
+      "judoka": "Vanessa Martin",
+      "competition": "Championnat du monde vétérans",
+      "lieu": "Sardaigne",
+      "categorie": "-57 kg",
+      "place": "2"
+    },
+    {
+      "annee": "2016",
+      "judoka": "Didier Bournhol",
+      "competition": "Championnat du monde vétérans",
+      "lieu": "Floride",
+      "categorie": "",
+      "place": "1"
+    },
+    {
+      "annee": "2016",
+      "judoka": "Vanessa Martin",
+      "competition": "Championnat du monde vétérans",
+      "lieu": "Miami",
+      "categorie": "-57 kg",
+      "place": "2"
+    }
+  ]
+}

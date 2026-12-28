@@ -1,0 +1,61 @@
+{
+  "photo_bandeau": "images/rentree-enfants.webp",
+  "tarifs_titre": "Tarifs 2025 / 2026",
+  "tarifs": [
+    {
+      "nom": "Babys",
+      "public": "4 et 5 ans",
+      "prix": "200 €",
+      "detail": "154 € de cotisation + 46 € de licence"
+    },
+    {
+      "nom": "Enfants",
+      "public": "dès 6 ans",
+      "prix": "250 €",
+      "detail": "204 € de cotisation + 46 € de licence"
+    },
+    {
+      "nom": "Ados & adultes",
+      "public": "dès 12 ans",
+      "prix": "270 €",
+      "detail": "224 € de cotisation + 46 € de licence"
+    }
+  ],
+  "tarifs_note": "Licence et assurance comprises. 20 € de réduction à partir du 2e enfant. Virement (préféré), chèques ou chèques-vacances. Self-défense, de janvier à juin 2027 : 180 €, gratuit pour les licenciés du club.",
+  "etapes": [
+    {
+      "titre": "Essayez",
+      "texte": "Deux cours gratuits, sans engagement."
+    },
+    {
+      "titre": "Remplissez le dossier",
+      "texte": "Fiche d'inscription, questionnaire de santé et une photo d'identité."
+    },
+    {
+      "titre": "Déposez-le au dojo",
+      "texte": "Avec le règlement, avant le 3e cours."
+    }
+  ],
+  "documents": [
+    {
+      "nom": "Questionnaire médical, mineurs",
+      "fichier": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:a4a3f1b5-704d-4d72-9dd6-6c2bae2d2300",
+      "image": "images/doc-questionnaire-mineurs.webp"
+    },
+    {
+      "nom": "Questionnaire médical, majeurs",
+      "fichier": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:9ae6c85d-220d-4c26-afdd-9eb6087e1465",
+      "image": "images/doc-questionnaire-majeurs.webp"
+    },
+    {
+      "nom": "Attestation sur l'honneur, mineurs",
+      "fichier": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:175c42f8-b034-47c5-9799-8d677b8e11e7",
+      "image": "images/doc-attestation-mineurs.webp"
+    },
+    {
+      "nom": "Attestation sur l'honneur, majeurs",
+      "fichier": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:9cd196cc-8c8c-45cd-824a-ee0c7227544a",
+      "image": "images/doc-attestation-majeurs.webp"
+    }
+  ]
+}
