@@ -2,26 +2,26 @@
   "titre": "Club de Judo/Ju-Jitsu",
   "sous_titre": "de l'Isle Jourdain",
   "photos_accueil": [
-    { "image": "images/salut-dojo.webp?v=2612281148", "description": "Le salut au dojo du JKCL" },
-    { "image": "images/entrainement-enfants.webp?v=2612281148", "description": "Entraînement des enfants sur le tatami" },
-    { "image": "images/rentree-enfants.webp?v=2612281148", "description": "Les jeunes judokas assis au bord du tatami" }
+    { "image": "images/salut-dojo.webp?v=2612281209", "description": "Le salut au dojo du JKCL" },
+    { "image": "images/entrainement-enfants.webp?v=2612281209", "description": "Entraînement des enfants sur le tatami" },
+    { "image": "images/rentree-enfants.webp?v=2612281209", "description": "Les jeunes judokas assis au bord du tatami" }
   ],
   "essai_titre": "2 cours d'essai gratuits",
-  "essai_texte": "Venez en tenue de sport, on s'occupe du reste.",
+  "essai_texte": "La tenue est fournie pour les cours d'essai.",
   "cours": [
-    { "nom": "Babys", "public": "4 et 5 ans", "image": "images/babys-vanessa.webp?v=2612281148" },
-    { "nom": "Enfants", "public": "6 à 11 ans", "image": "images/entrainement-enfants.webp?v=2612281148" },
-    { "nom": "Ados & adultes", "public": "dès 12 ans", "image": "images/pyramide.webp?v=2612281148" },
-    { "nom": "Self-défense", "public": "dès 14 ans", "image": "images/dojo-ceremonie.webp?v=2612281148" }
+    { "nom": "Babys", "public": "4 et 5 ans", "image": "images/babys-vanessa.webp?v=2612281209" },
+    { "nom": "Enfants", "public": "6 à 11 ans", "image": "images/entrainement-enfants.webp?v=2612281209" },
+    { "nom": "Ados & adultes", "public": "dès 12 ans", "image": "images/pyramide.webp?v=2612281209" },
+    { "nom": "Self-défense", "public": "dès 14 ans", "image": "images/dojo-ceremonie.webp?v=2612281209" }
   ],
   "galerie": [
-    { "image": "images/rentree-enfants.webp?v=2612281148", "description": "Les jeunes judokas au bord du tatami", "format": "haut" },
-    { "image": "images/equipe-competition.webp?v=2612281148", "description": "L'équipe du club en compétition", "format": "large" },
-    { "image": "images/remise-ceinture.webp?v=2612281148", "description": "Remise de ceinture", "format": "haut" },
-    { "image": "images/noel-tatami.webp?v=2612281148", "description": "Le Noël du judo", "format": "normal" },
-    { "image": "images/salut-dojo.webp?v=2612281148", "description": "Le salut au dojo", "format": "normal" },
-    { "image": "images/babys-vanessa.webp?v=2612281148", "description": "Les babys et leur professeure", "format": "large" },
-    { "image": "images/podium-minimes.webp?v=2612281148", "description": "Podium minimes à Toulouse", "format": "large" }
+    { "image": "images/rentree-enfants.webp?v=2612281209", "description": "Les jeunes judokas au bord du tatami", "format": "haut" },
+    { "image": "images/equipe-competition.webp?v=2612281209", "description": "L'équipe du club en compétition", "format": "large" },
+    { "image": "images/remise-ceinture.webp?v=2612281209", "description": "Remise de ceinture", "format": "haut" },
+    { "image": "images/noel-tatami.webp?v=2612281209", "description": "Le Noël du judo", "format": "normal" },
+    { "image": "images/salut-dojo.webp?v=2612281209", "description": "Le salut au dojo", "format": "normal" },
+    { "image": "images/babys-vanessa.webp?v=2612281209", "description": "Les babys et leur professeure", "format": "large" },
+    { "image": "images/podium-minimes.webp?v=2612281209", "description": "Podium minimes à Toulouse", "format": "large" }
   ],
   "videos": []
 }

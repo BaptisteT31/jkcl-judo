@@ -220,7 +220,7 @@ async function pageAccueil(site) {
 
   // Contact
   const q = encodeURIComponent(site.adresse_carte || site.adresse || '');
-  $('map').src = `https://maps.google.com/maps?q=${q}&t=h&z=17&output=embed`;
+  $('map').src = `https://maps.google.com/maps?q=${q}&t=m&z=16&output=embed`;
   $('mapLink').href = `https://www.google.com/maps/search/?api=1&query=${q}`;
   $('mapLink').textContent = site.adresse || '';
   if (url(site.photo_exterieur)) {
@@ -260,6 +260,19 @@ async function pageClub() {
   fillTexts(d); $('bandeau').src = d.photo_bandeau;
   $('story').innerHTML = (d.histoire || []).map((h, i) => `<li style="--i:${i + 1}"><article>
     ${url(h.image) ? `<img src="${url(h.image)}" alt="" loading="lazy">` : ''}<div><b>${esc(h.annee)}</b><p>${esc(h.texte)}</p></div></article></li>`).join('');
+  // Les dates apparaissent et la ligne rouge avance à mesure que l'on descend
+  const frise = $('story');
+  const vus = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('vu'); vus.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -18% 0px' });
+  frise.querySelectorAll('li').forEach(li => vus.observe(li));
+  const avancer = () => {
+    const r = frise.getBoundingClientRect();
+    frise.style.setProperty('--p', Math.min(1, Math.max(0, (innerHeight * .82 - r.top) / r.height)).toFixed(3));
+  };
+  addEventListener('scroll', avancer, { passive: true });
+  addEventListener('resize', avancer);
+  avancer();
   $('life').innerHTML = (d.vie || []).map(v => `<article>${url(v.image) ? `<img src="${url(v.image)}" alt="" loading="lazy">` : ''}<h3>${esc(v.titre)}</h3><p>${esc(v.texte)}</p></article>`).join('');
 }
 
