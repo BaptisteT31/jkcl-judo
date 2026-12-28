@@ -1,24 +1,24 @@
 {
-  "photo_bandeau": "images/rentree-enfants.webp",
-  "tarifs_titre": "Tarifs 2025 / 2026",
+  "photo_bandeau": "images/entrainement-enfants.webp",
+  "tarifs_titre": "Tarifs 2026 / 2027",
   "tarifs": [
     {
       "nom": "Babys",
       "public": "4 et 5 ans",
-      "prix": "200 €",
-      "detail": "154 € de cotisation + 46 € de licence"
+      "prix": "210 €",
+      "detail": "164 € de cotisation + 46 € de licence"
     },
     {
       "nom": "Enfants",
       "public": "dès 6 ans",
-      "prix": "250 €",
-      "detail": "204 € de cotisation + 46 € de licence"
+      "prix": "260 €",
+      "detail": "214 € de cotisation + 46 € de licence"
     },
     {
       "nom": "Ados & adultes",
       "public": "dès 12 ans",
-      "prix": "270 €",
-      "detail": "224 € de cotisation + 46 € de licence"
+      "prix": "280 €",
+      "detail": "234 € de cotisation + 46 € de licence"
     }
   ],
   "tarifs_note": "Licence et assurance comprises. 20 € de réduction à partir du 2e enfant. Virement (préféré), chèques ou chèques-vacances. Self-défense, de janvier à juin 2027 : 180 €, gratuit pour les licenciés du club.",
@@ -38,23 +38,28 @@
   ],
   "documents": [
     {
+      "nom": "Fiche d'inscription 2026 / 2027",
+      "fichier": "documents/fiche-inscription-2026-2027.pdf",
+      "image": "images/doc-fiche-inscription.webp"
+    },
+    {
       "nom": "Questionnaire médical, mineurs",
-      "fichier": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:a4a3f1b5-704d-4d72-9dd6-6c2bae2d2300",
+      "fichier": "documents/questionnaire-medical-mineurs.pdf",
       "image": "images/doc-questionnaire-mineurs.webp"
     },
     {
       "nom": "Questionnaire médical, majeurs",
-      "fichier": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:9ae6c85d-220d-4c26-afdd-9eb6087e1465",
+      "fichier": "documents/questionnaire-medical-majeurs.pdf",
       "image": "images/doc-questionnaire-majeurs.webp"
     },
     {
       "nom": "Attestation sur l'honneur, mineurs",
-      "fichier": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:175c42f8-b034-47c5-9799-8d677b8e11e7",
+      "fichier": "documents/attestation-mineurs.pdf",
       "image": "images/doc-attestation-mineurs.webp"
     },
     {
       "nom": "Attestation sur l'honneur, majeurs",
-      "fichier": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:9cd196cc-8c8c-45cd-824a-ee0c7227544a",
+      "fichier": "documents/attestation-majeurs.pdf",
       "image": "images/doc-attestation-majeurs.webp"
     }
   ]

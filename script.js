@@ -48,7 +48,11 @@ function layout() {
   onScroll();
 }
 
+const trait = d => `<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
 const ICONES = {
+  tel: trait('<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>'),
+  mail: trait('<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/>'),
+  telecharger: trait('<path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/>'),
   Facebook: '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6.03 4.39 11.03 10.13 11.93v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.25h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg>',
   Instagram: '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r=".6"/></svg>',
 };
@@ -213,7 +217,7 @@ async function pageAccueil(site) {
 
   // Contact
   const q = encodeURIComponent(site.adresse_carte || site.adresse || '');
-  $('map').src = `https://maps.google.com/maps?q=${q}&z=16&output=embed`;
+  $('map').src = `https://maps.google.com/maps?q=${q}&t=h&z=17&output=embed`;
   $('mapLink').href = `https://www.google.com/maps/search/?api=1&query=${q}`;
   $('mapLink').textContent = site.adresse || '';
   if (url(site.photo_exterieur)) {
@@ -222,14 +226,17 @@ async function pageAccueil(site) {
     $('dehors').addEventListener('click', () => openOverlay(`<img src="${url(site.photo_exterieur)}" alt="Le dojo vu de l'extérieur">`));
   }
   $('phones').innerHTML = (site.contacts || []).filter(c => c.telephone).map(c =>
-    `<a href="${telHref(c.telephone)}"><span>${esc(c.nom)}</span><b>${esc(c.telephone)}</b></a>`).join('')
-    + (site.email ? `<a href="mailto:${esc(site.email)}"><span>E-mail</span><b class="mail">${esc(site.email)}</b></a>` : '');
+    `<a href="${telHref(c.telephone)}">${ICONES.tel}<div><span>${esc(c.nom)}</span><b>${esc(c.telephone)}</b></div></a>`).join('')
+    + (site.email ? `<a href="mailto:${esc(site.email)}">${ICONES.mail}<div><span>E-mail</span><b class="mail">${esc(site.email)}</b></div></a>` : '');
 
   // Le formulaire n'apparaît que si une adresse e-mail est renseignée dans l'admin
   const form = $('form');
   form.hidden = !site.email;
   form.addEventListener('submit', async e => {
     e.preventDefault();
+    const v = new FormData(form);
+    location.href = `mailto:${site.email}?subject=${encodeURIComponent('Message du site : ' + v.get('nom'))}&body=${encodeURIComponent(v.get('message') + '\n\n' + v.get('nom') + '\n' + v.get('email'))}`;
+    return;
     const btn = form.querySelector('button'), msg = $('formMsg');
     btn.disabled = true; msg.textContent = 'Envoi…'; msg.className = 'form-msg';
     try {
@@ -291,7 +298,8 @@ async function pageInscription() {
   $('docsBloc').hidden = !docs.length;
   $('docs').innerHTML = docs.map(x => `<li><a href="${url(x.fichier)}" target="_blank" rel="noopener">
     <span class="doc-page">${url(x.image) ? `<img src="${url(x.image)}" alt="" loading="lazy">` : '<b>PDF</b>'}</span>
-    <strong>${esc(x.nom)}</strong><span class="btn btn-sm">Ouvrir</span></a></li>`).join('');
+    <strong>${esc(x.nom)}</strong><span class="btn btn-sm">Ouvrir</span></a>
+    <a class="dl" href="${url(x.fichier)}" download="${esc(x.nom.replace(/[\\/:*?"<>|]+/g, '-'))}.pdf" target="_blank" rel="noopener" title="Télécharger" aria-label="Télécharger : ${esc(x.nom)}">${ICONES.telecharger}</a></li>`).join('');
 }
 
 // Révisions : une ceinture à la fois, des cartes à retourner
