@@ -108,8 +108,8 @@ function renderPlanning(p) {
     return `<div class="slot" style="${slotStyle(t.couleur)}"><b>${plage(c)}</b><strong>${esc(t.nom)}</strong><small>${esc(c.detail || t.public)}</small></div>`;
   };
 
-  // La saison affichée change toute seule au 1er janvier : 2027 donne « 2027 / 2028 »
-  const an = new Date().getFullYear();
+  // La saison affichée change toute seule au 1er septembre
+  const an = saisonDebut(new Date());
   $('saison').textContent = `Saison ${an} / ${an + 1}`;
   $('planningNote').textContent = p.note || '';
   $('timetable').style.setProperty('--days', jours.length);
@@ -151,6 +151,7 @@ function renderCompetitions(d) {
   $('competNote').textContent = d.note || '';
   dessiner();
 }
+const saisonDebut = d => d.getFullYear() - (d.getMonth() < 8 ? 1 : 0);
 function choixPlanning() {
   const boutons = [...$('planChoix').children];
   const montrer = nom => boutons.forEach(b => {
@@ -224,7 +225,7 @@ async function pageAccueil(site) {
   $('mapLink').textContent = site.adresse || '';
   if (url(site.photo_exterieur)) {
     $('dehors').hidden = false;
-    $('dehors').innerHTML = `<img src="${url(site.photo_exterieur)}" alt="Le dojo vu de l'extérieur" loading="lazy">${site.photo_exterieur_credit ? `<small>© ${esc(site.photo_exterieur_credit)}</small>` : ''}`;
+    $('dehors').innerHTML = `<img src="${url(site.photo_exterieur)}" alt="Le dojo vu de l'extérieur">${site.photo_exterieur_credit ? `<small>© ${esc(site.photo_exterieur_credit)}</small>` : ''}`;
     $('dehors').addEventListener('click', () => openOverlay(`<img src="${url(site.photo_exterieur)}" alt="Le dojo vu de l'extérieur">`));
   }
   $('phones').innerHTML = (site.contacts || []).filter(c => c.telephone).map(c =>
