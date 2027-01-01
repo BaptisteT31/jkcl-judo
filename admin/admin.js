@@ -3,7 +3,7 @@
 
 const T = (k, l, aide) => ({ k, l, aide, t: 'texte' });
 const L = (k, l, aide) => ({ k, l, aide, t: 'long' });
-const P = (k, l) => ({ k, l, t: 'photo' });
+const P = (k, l, ratio = 0) => ({ k, l, ratio, t: 'photo' });
 const liste = (k, l, un, champs, titre, aide) => ({ k, l, un, champs, titre, aide, t: 'liste' });
 
 const RUBRIQUES = [
@@ -31,6 +31,15 @@ const RUBRIQUES = [
   { id: 'accueil', nom: 'Textes de l\'accueil', aide: 'Titre, cours d\'essai, présentation des cours', fichier: 'accueil', vue: '', champs: [
     T('titre', 'Grand titre'), T('sous_titre', 'Suite du titre'), T('essai_titre', 'Bandeau rouge : titre'), T('essai_texte', 'Bandeau rouge : texte'),
     liste('cours', 'Les cours', 'un cours', [T('nom', 'Nom'), T('public', 'Public'), P('image', 'Photo')], 'nom'),
+  ] },
+  { id: 'bureau', nom: 'Le bureau', aide: 'Présidence, secrétariat et trésorerie', fichier: 'bureau', vue: '#bureau', champs: [
+    T('titre', 'Titre de la section'),
+    liste('postes', 'Postes', 'un poste', [
+      T('nom', 'Nom du poste'),
+      liste('personnes', 'Personnes', 'une personne', [
+        T('nom', 'Nom'), T('telephone', 'Téléphone (facultatif)'), L('detail', 'Précision (facultatif)'), P('photo', 'Photo (facultatif)', 1)
+      ], 'nom', 'Les personnes sont affichées dans l’ordre, les unes sous les autres. Les cases sans nom sont masquées.'),
+    ], 'nom', 'Modifiez les noms ou ajoutez une personne : elle apparaîtra en dessous dans le poste.'),
   ] },
   { id: 'inscription', nom: 'Inscription et tarifs', aide: 'Prix, étapes, documents à télécharger', fichier: 'inscription', vue: 'inscription.html', champs: [
     T('tarifs_titre', 'Titre des tarifs'),
@@ -68,7 +77,7 @@ const RUBRIQUES = [
     T('email', 'E-mail du club', 'Dès qu\'il est rempli, un formulaire apparaît sur le site et les messages arrivent à cette adresse.'),
     T('adresse', 'Adresse affichée'), T('adresse_carte', 'Adresse cherchée sur Google Maps', 'À changer seulement si le point rouge est mal placé.'),
     T('facebook', 'Lien Facebook'), T('instagram', 'Lien Instagram'),
-    P('photo_exterieur', 'Photo du dojo vu de l\'extérieur'), T('photo_exterieur_credit', 'Auteur de cette photo (facultatif)'),
+    P('photo_exterieur', 'Photo de l’entrée de la salle'), T('photo_exterieur_credit', 'Auteur de cette photo (facultatif)'),
   ] },
 ];
 
@@ -76,6 +85,7 @@ const options = c => typeof c.choix === 'function' ? c.choix() : c.choix;
 const JOURS = ['lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
 const app = document.getElementById('app');
 let jeton = null, data = null, rub = null, modifie = false;
+let versionContenu = 0, generationNavigation = 0, uploadsEnCours = 0;
 
 // ----- Outils -----
 function h(tag, attrs = {}, ...enfants) {
@@ -102,31 +112,41 @@ function message(texte, ko) {
 const site = p => /^(https?|blob):/.test(p) ? p : '../' + p;
 const clair = c => { const n = parseInt(String(c || '#888888').slice(1), 16); return (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255 > 0.6; };
 function changer() {
-  modifie = true;
+  modifie = true; versionContenu++;
+  const b = document.getElementById('save'), etat = document.getElementById('etat');
+  if (b) b.disabled = uploadsEnCours > 0;
+  if (etat) etat.textContent = 'Changements non publiés';
+}
+function modifierUploads(delta) {
+  uploadsEnCours = Math.max(0, uploadsEnCours + delta);
   const b = document.getElementById('save');
-  if (b) { b.disabled = false; document.getElementById('etat').textContent = 'Changements non publiés'; }
+  if (b) b.disabled = uploadsEnCours > 0 || !modifie;
 }
 addEventListener('beforeunload', e => { if (modifie) e.preventDefault(); });
 
-// Réduit la photo avant l'envoi : 2000 px maximum, donc un site rapide même avec des photos de téléphone
-async function reduire(f) {
-  let bmp;
-  try { bmp = await createImageBitmap(f, { imageOrientation: 'from-image' }); }
-  catch { throw new Error('Cette photo n\'est pas lisible. Enregistrez-la en JPG puis réessayez.'); }
-  const k = Math.min(1, 2000 / Math.max(bmp.width, bmp.height));
-  const c = h('canvas', { width: Math.round(bmp.width * k), height: Math.round(bmp.height * k) });
-  c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height);
-  const b = await new Promise(ok => c.toBlob(ok, 'image/webp', .82));
+// Réduit la photo avant l'envoi : 2000 px maximum, avec le rectangle de recadrage éventuel.
+async function reduire(f, crop) {
+  const bmp = await decoderImageRecadrage(f);
+  const r = crop || { x: 0, y: 0, width: bmp.width, height: bmp.height };
+  const dimensions = dimensionsSortieRecadrage(r.width, r.height, r.ratio);
+  const c = h('canvas', { width: dimensions.width, height: dimensions.height });
+  let b;
+  try {
+    c.getContext('2d').drawImage(bmp, r.x, r.y, r.width, r.height, 0, 0, c.width, c.height);
+    b = await new Promise(ok => c.toBlob(ok, 'image/webp', .82));
+  } finally { bmp.close?.(); }
+  if (!b) throw new Error('Le navigateur n’a pas pu préparer cette photo. Réessayez avec un JPG ou un PNG.');
   return new File([b], f.name.replace(/\.\w+$/, '') + (b.type === 'image/webp' ? '.webp' : '.png'), { type: b.type });
 }
-async function envoyer(f) {
+async function envoyer(f, crop, estPdf = false) {
   const fd = new FormData();
-  fd.append('fichier', f.type === 'application/pdf' ? f : await reduire(f));
+  fd.append('fichier', estPdf || f.type === 'application/pdf' ? f : await reduire(f, crop));
   return (await api('envoyer', fd)).chemin;
 }
 
 // ----- Cases à remplir -----
 function champ(c, obj) {
+  let operationChamp = 0;
   const maj = v => { obj[c.k] = v; changer(); };
   const label = (...x) => h('label', { class: 'field' }, c.l, c.aide && h('small', {}, c.aide), ...x);
   if (c.t === 'semaine') return semaine();
@@ -137,16 +157,42 @@ function champ(c, obj) {
     const zone = h('div', { class: 'photo' });
     const dessiner = () => {
       const v = obj[c.k];
+      const pendantEnvoi = async action => {
+        const operation = ++operationChamp, generation = generationNavigation;
+        modifierUploads(1);
+        zone.querySelectorAll('button,input').forEach(e => { e.disabled = true; });
+        try {
+          const chemin = await action();
+          if (operation === operationChamp && generation === generationNavigation && zone.isConnected && chemin) maj(chemin);
+        } catch (e) { erreur(e); }
+        finally { modifierUploads(-1); dessiner(); }
+      };
       const inp = h('input', { type: 'file', accept: c.t === 'photo' ? 'image/*' : 'application/pdf', hidden: true, onchange: async () => {
-        if (!inp.files[0]) return;
-        btn.disabled = true; btn.textContent = 'Envoi…';
-        try { maj(await envoyer(inp.files[0])); } catch (e) { erreur(e); }
-        dessiner();
+        const f = inp.files[0];
+        if (!f) return;
+        await pendantEnvoi(async () => {
+          btn.textContent = c.t === 'photo' ? 'Recadrage…' : 'Envoi…';
+          if (c.t === 'photo') {
+            const r = await recadrerImage(f, { ratio: c.ratio || 0, allowOriginal: true });
+            if (!r) return null;
+            btn.textContent = 'Envoi…';
+            return envoyer(r.file, r.crop);
+          }
+          btn.textContent = 'Envoi…';
+          return envoyer(f, null, true);
+        });
       } });
       const btn = h('button', { type: 'button', class: 'btn alt', onclick: () => inp.click() }, v ? (c.t === 'photo' ? 'Changer la photo' : 'Changer le fichier') : (c.t === 'photo' ? 'Choisir une photo' : 'Choisir un PDF'));
+      const btnCrop = v && c.t === 'photo' ? h('button', { type: 'button', class: 'btn alt', title: 'Créer une nouvelle image sans modifier l’original', onclick: () => pendantEnvoi(async () => {
+        btnCrop.textContent = 'Recadrage…';
+        const r = await recadrerImage(site(v), { nom: v.split('/').pop().split('?')[0], ratio: c.ratio || 0, allowOriginal: false });
+        if (!r) return null;
+        btnCrop.textContent = 'Envoi…';
+        return envoyer(r.file, r.crop);
+      }) }, 'Recadrer une copie') : null;
       zone.replaceChildren(...[
         v && (c.t === 'photo' ? h('img', { src: site(v), alt: '' }) : h('a', { href: site(v), target: '_blank', rel: 'noopener' }, 'Voir le fichier actuel')),
-        btn, inp, v && h('button', { type: 'button', class: 'btn alt', onclick: () => { maj(''); dessiner(); } }, 'Retirer')].filter(Boolean));
+        btn, inp, btnCrop, v && h('button', { type: 'button', class: 'btn alt', onclick: () => { operationChamp++; maj(''); dessiner(); } }, 'Retirer')].filter(Boolean));
     };
     dessiner();
     return h('div', { class: 'field' }, c.l, zone);
@@ -245,23 +291,46 @@ const haut = () => h('header', { class: 'top' }, h('div', {}, h('img', { src: '.
   h('p', { class: 'demo' }, 'Démonstration : essayez librement, rien n\'est enregistré et le site ne change pas.'));
 
 function accueil() {
+  versionContenu++; generationNavigation++;
   modifie = false; rub = null;
   app.replaceChildren(haut(), h('main', { class: 'wrap' }, h('h1', {}, 'Que voulez-vous modifier ?'),
     h('div', { class: 'tiles' }, RUBRIQUES.map(r => h('button', { type: 'button', class: 'tile', onclick: () => ouvrir(r) }, h('b', {}, r.nom), h('span', {}, r.aide))))));
   scrollTo(0, 0);
 }
 async function ouvrir(r) {
+  const generation = ++generationNavigation;
   try {
     const rep = await fetch(`../data/${r.fichier}.json?v=${Date.now()}`, { cache: 'no-store' });
     if (!rep.ok) throw new Error('Contenu introuvable.');
-    data = await rep.json();
-  } catch { return message('Impossible de charger cette rubrique. Vérifiez votre connexion.', true); }
+    const contenu = await rep.json();
+    if (generation !== generationNavigation) return;
+    versionContenu++; data = contenu;
+  } catch {
+    if (generation === generationNavigation) message('Impossible de charger cette rubrique. Vérifiez votre connexion.', true);
+    return;
+  }
   rub = r; modifie = false;
   const save = h('button', { type: 'button', class: 'btn', id: 'save', disabled: true, onclick: async () => {
+    const rubrique = rub, contenu = data, generation = generationNavigation, version = versionContenu;
     save.disabled = true; save.textContent = 'Publication…';
-    try { await api('enregistrer', { nom: r.fichier, contenu: data }); modifie = false; document.getElementById('etat').textContent = 'Démonstration'; message('Démonstration : sur le vrai site, ce serait en ligne. Ici, rien n\'est enregistré.'); }
-    catch (e) { save.disabled = false; erreur(e); }
-    save.textContent = 'Publier';
+    try {
+      await api('enregistrer', { nom: r.fichier, contenu });
+      if (rub !== rubrique || data !== contenu || generation !== generationNavigation) return;
+      const etat = document.getElementById('etat');
+      if (version === versionContenu) {
+        modifie = false;
+        if (etat) etat.textContent = 'Démonstration';
+        message('Démonstration : sur le vrai site, ce serait en ligne. Ici, rien n\'est enregistré.');
+      } else {
+        modifie = true;
+        if (etat) etat.textContent = 'Changements non publiés';
+        message('Publication terminée, mais de nouveaux changements sont à publier.', true);
+      }
+    } catch (e) { erreur(e); }
+    finally {
+      save.disabled = uploadsEnCours > 0 || !modifie;
+      save.textContent = 'Publier';
+    }
   } }, 'Publier');
   app.replaceChildren(haut(), h('main', { class: 'wrap' },
     h('button', { type: 'button', class: 'back', onclick: () => { if (quitter()) accueil(); } }, '← Toutes les rubriques'),

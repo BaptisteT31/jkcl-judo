@@ -4,22 +4,22 @@
     {
       "nom": "Présidence",
       "personnes": [
-        { "nom": "Thierry Meersman", "telephone": "", "detail": "" },
-        { "nom": "", "telephone": "", "detail": "" }
+        { "nom": "Thierry MEERSMAN", "telephone": "06.89.95.90.73", "detail": "", "photo": "" },
+        { "nom": "", "telephone": "", "detail": "", "photo": "" }
       ]
     },
     {
       "nom": "Secrétariat & communication",
       "personnes": [
-        { "nom": "Stéphan Abecassis", "telephone": "", "detail": "" },
-        { "nom": "", "telephone": "", "detail": "" }
+        { "nom": "Stéphan ABECASSIS", "telephone": "06.10.01.23.92", "detail": "", "photo": "" },
+        { "nom": "", "telephone": "", "detail": "", "photo": "" }
       ]
     },
     {
       "nom": "Trésorerie",
       "personnes": [
-        { "nom": "Florence Carriere", "telephone": "", "detail": "" },
-        { "nom": "", "telephone": "", "detail": "" }
+        { "nom": "Florence CARRIERE", "telephone": "06.17.36.87.29", "detail": "", "photo": "" },
+        { "nom": "", "telephone": "", "detail": "", "photo": "" }
       ]
     }
   ]

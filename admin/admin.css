@@ -77,6 +77,23 @@ dialog::backdrop { background: rgba(0,0,0,.6); }
 .login .btn { width: 100%; margin-top: 1.4rem; }
 .err { color: var(--red); font-weight: 700; margin-top: .8rem; }
 
+dialog.crop-dialog { width: min(900px, 96vw); max-height: 94vh; overflow: auto; }
+.crop-dialog h2 { font-size: 1.4rem; }
+.crop-help { color: var(--soft); margin-top: .4rem; }
+.crop-canvas { display: block; max-width: 100%; max-height: 55vh; width: auto; height: auto; margin: 1rem auto; background: #161617; touch-action: none; cursor: grab; }
+.crop-canvas:active { cursor: grabbing; }
+.crop-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: end; }
+.crop-controls label { font-weight: 700; }
+.crop-controls select, .crop-controls input[type=range] { display: block; width: 100%; margin-top: .35rem; }
+.crop-zoom-value { color: var(--soft); font-weight: 400; }
+.crop-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .7rem; margin-top: 1.2rem; }
+.crop-actions .crop-reset { margin-right: auto; }
+@media (max-width: 600px) {
+  .crop-controls { grid-template-columns: 1fr; }
+  .crop-actions .btn { width: 100%; }
+  .crop-actions .crop-reset { margin-right: 0; }
+}
+
 @media (max-width: 820px) {
   .week { grid-template-columns: 1fr; }
   .day h3 { text-align: left; font-size: 1.1rem; }

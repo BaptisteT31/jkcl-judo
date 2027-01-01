@@ -136,13 +136,17 @@ a.new:hover h3 { color: var(--red); }
 /* ===== Bureau ===== */
 .bureau-postes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1.2rem; }
 .bureau-poste { background: var(--panel); border-top: 4px solid var(--red); border-radius: var(--r); padding: 1.4rem; }
-.bureau-poste h3 { color: var(--red); margin-bottom: 1rem; text-transform: uppercase; }
-.bureau-personnes { display: grid; gap: 1rem; }
+.bureau-poste h3 { color: #ff6b7a; margin-bottom: 1rem; text-transform: uppercase; }
+.bureau-personnes { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+.bureau-personne { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; gap: .8rem; }
+.bureau-personne.avec-photo { grid-template-columns: 72px minmax(0, 1fr); }
 .bureau-personne + .bureau-personne { border-top: 1px solid var(--line); padding-top: 1rem; }
-.bureau-personne strong { display: block; font: 700 1.15rem/1.3 var(--display); }
-.bureau-personne p { color: var(--muted); margin-top: .35rem; }
-.bureau-personne a { display: inline-block; margin-top: .45rem; color: var(--red); font-weight: 700; }
-.bureau-personne a:hover { text-decoration: underline; }
+.bureau-photo { width: 72px; height: 72px; object-fit: cover; border-radius: var(--r); background: var(--line); }
+.bureau-identite { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .5rem; }
+.bureau-identite strong { font: 700 1.15rem/1.3 var(--display); }
+.bureau-personne-infos p { color: var(--muted); margin-top: .35rem; }
+.bureau-personne a.bureau-tel { display: inline; margin: 0; color: #ff6b7a; font-weight: 700; white-space: nowrap; }
+.bureau-personne a.bureau-tel:hover { text-decoration: underline; }
 
 /* ===== Vidéos ===== */
 .videos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 1.2rem; }
@@ -287,6 +291,10 @@ a.new:hover h3 { color: var(--red); }
 .legal { padding-top: 9rem; max-width: 80ch; }
 .legal h1 { font-size: 2rem; }
 .legal h3 { margin: 1.8rem 0 .4rem; }
+.credit-github { display: inline-flex; flex-direction: column; align-items: flex-start; gap: .45rem; margin-top: .8rem; font-weight: 700; }
+.credit-github span { border-bottom: 2px solid var(--red); }
+.credit-github svg { width: 32px; height: 32px; }
+.credit-github:hover { color: var(--red); }
 
 /* ===== Pied de page ===== */
 .footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.2rem 2rem; padding: 2rem var(--gutter); border-top: 6px solid var(--red); }

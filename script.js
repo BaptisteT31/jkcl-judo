@@ -164,7 +164,7 @@ function choixPlanning() {
 
 function renderBureau(d) {
   const postes = (d.postes || []).map(p => ({
-    nom: p.nom || '',
+    nom: String(p.nom || '').trim() || 'Bureau',
     personnes: (p.personnes || []).filter(x => String(x.nom || '').trim())
   })).filter(p => p.personnes.length);
   $('bureauTitre').textContent = d.titre || 'Le bureau';
@@ -173,10 +173,15 @@ function renderBureau(d) {
     <article class="bureau-poste">
       <h3>${esc(p.nom)}</h3>
       <div class="bureau-personnes">${p.personnes.map(x => `
-        <div class="bureau-personne">
-          <strong>${esc(x.nom)}</strong>
-          ${x.detail ? `<p>${esc(x.detail)}</p>` : ''}
-          ${x.telephone ? `<a href="${telHref(x.telephone)}">${esc(x.telephone)}</a>` : ''}
+        <div class="bureau-personne${url(x.photo) ? ' avec-photo' : ''}">
+          ${url(x.photo) ? `<img class="bureau-photo" src="${url(x.photo)}" alt="${esc(x.nom)}" loading="lazy">` : ''}
+          <div class="bureau-personne-infos">
+            <div class="bureau-identite">
+              <strong>${esc(x.nom)}</strong>
+              ${x.telephone ? `<a class="bureau-tel" href="${telHref(x.telephone)}">(${esc(x.telephone)})</a>` : ''}
+            </div>
+            ${x.detail ? `<p>${esc(x.detail)}</p>` : ''}
+          </div>
         </div>`).join('')}</div>
     </article>`).join('');
 }
@@ -259,8 +264,8 @@ async function pageAccueil(site) {
   $('adresse').textContent = site.adresse || '';
   if (url(site.photo_exterieur)) {
     $('dehors').hidden = false;
-    $('dehors').innerHTML = `<img src="${url(site.photo_exterieur)}" alt="Le dojo vu de l'extérieur">${site.photo_exterieur_credit ? `<small>© ${esc(site.photo_exterieur_credit)}</small>` : ''}`;
-    $('dehors').addEventListener('click', () => openOverlay(`<img src="${url(site.photo_exterieur)}" alt="Le dojo vu de l'extérieur">`));
+    $('dehors').innerHTML = `<img src="${url(site.photo_exterieur)}" alt="L’entrée de la salle du JKCL">${site.photo_exterieur_credit ? `<small>© ${esc(site.photo_exterieur_credit)}</small>` : ''}`;
+    $('dehors').addEventListener('click', () => openOverlay(`<img src="${url(site.photo_exterieur)}" alt="L’entrée de la salle du JKCL">`));
   }
   $('phones').innerHTML = (site.contacts || []).filter(c => c.telephone).map(c =>
     `<a href="${telHref(c.telephone)}">${ICONES.tel}<div><span>${esc(c.nom)}</span><b>${esc(c.telephone)}</b></div></a>`).join('')
