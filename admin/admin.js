@@ -59,9 +59,12 @@ const RUBRIQUES = [
     liste('resultats', 'Résultats', 'un résultat', [T('judoka', 'Judoka'), T('competition', 'Compétition'), T('annee', 'Année'), T('place', 'Place', 'Un chiffre : 1, 2, 3…'), T('categorie', 'Catégorie'), T('lieu', 'Lieu')], r => [r.annee, r.judoka, r.competition].filter(Boolean).join(', ')),
     P('photo_bandeau', 'Photo en haut de la page'),
   ] },
-  { id: 'equipe', nom: 'Équipe', aide: 'Professeurs et encadrants', fichier: 'equipe', vue: 'equipe.html', champs: [
-    liste('membres', 'Membres', 'une personne', [T('nom', 'Nom'), P('photo', 'Photo'), T('role', 'Rôle'), T('niveau', 'Niveau'), T('discipline', 'Discipline'), L('resume', 'Présentation')], 'nom'),
+  { id: 'equipe', nom: 'Équipe', aide: 'Les professeurs du club', fichier: 'equipe', vue: 'equipe.html', champs: [
+    liste('membres', 'Les professeurs', 'un professeur', [T('nom', 'Nom'), P('photo', 'Photo'), T('role', 'Rôle'), T('niveau', 'Niveau'), T('discipline', 'Discipline'), L('resume', 'Présentation')], 'nom'),
     P('photo_bandeau', 'Photo en haut de la page'),
+  ] },
+  { id: 'mentions', nom: 'Mentions légales', aide: 'Éditeur, photos et données personnelles', fichier: 'mentions', vue: 'mentions-legales.html', note: 'La création du site (Baptiste Teulier) est fixe : elle ne peut pas être modifiée ici.', champs: [
+    L('editeur', 'Éditeur'), L('photos', 'Photos'), L('donnees_personnelles', 'Données personnelles'),
   ] },
   { id: 'club', nom: 'Le club', aide: 'Histoire et vie du club', fichier: 'club', vue: 'club.html', champs: [
     L('accroche', 'Phrase de présentation'),
@@ -334,7 +337,7 @@ async function ouvrir(r) {
   } }, 'Publier');
   app.replaceChildren(haut(), h('main', { class: 'wrap' },
     h('button', { type: 'button', class: 'back', onclick: () => { if (quitter()) accueil(); } }, '← Toutes les rubriques'),
-    h('h1', {}, r.nom), r.champs.map(c => champ(c, data))),
+    h('h1', {}, r.nom), r.note && h('p', { class: 'help' }, r.note), r.champs.map(c => champ(c, data))),
     h('div', { class: 'bar' }, h('div', {}, h('p', { id: 'etat' }, 'Démonstration'),
       h('button', { type: 'button', class: 'btn alt', onclick: async () => {
         if (!confirm('Revenir à la version d\'avant la dernière publication ?')) return;

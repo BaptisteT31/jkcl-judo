@@ -221,7 +221,15 @@ async function pageAccueil(site) {
       <div><time>${jour(n.date)}</time><h3>${esc(n.titre)}</h3><p>${esc(n.texte)}</p></div>`;
     return lien ? `<a class="new" href="${lien}" target="_blank" rel="noopener">${corps}</a>` : `<article class="new">${corps}</article>`;
   }).join('');
-  if (url(site.facebook)) $('fbLink').href = site.facebook; else $('fbLink').hidden = true;
+  // Liens de suivi distincts : Facebook et Instagram, avec repli si l’un des deux n’est pas renseigné.
+  let reseauVisible = false;
+  [['fbLink', 'facebook', 'Facebook'], ['instagramLink', 'instagram', 'Instagram']].forEach(([id, cle, nom]) => {
+    const lien = $(id), adresse = url(site[cle]);
+    lien.hidden = !adresse;
+    lien.innerHTML = adresse ? ICONES[nom] : '';
+    if (adresse) { lien.href = site[cle]; reseauVisible = true; }
+  });
+  $('follow').hidden = !reseauVisible;
 
   $('courses').innerHTML = (a.cours || []).map(c => `
     <a class="course" href="#planning"><img src="${url(c.image)}" alt="" loading="lazy">
@@ -318,12 +326,22 @@ async function pageClub() {
 async function pageEquipe() {
   const d = await loadJSON('equipe');
   $('bandeau').src = d.photo_bandeau;
-  $('team').innerHTML = (d.membres || []).map(m => `
+  const fiche = m => `
     <article class="member">
       <div class="member-photo"><img src="${url(m.photo) || 'images/logo.png'}" alt="${esc(m.nom)}" loading="lazy"${url(m.photo) ? '' : ' class="none"'}></div>
       <div><h3>${esc(m.nom)}</h3><p class="grade">${esc([m.role, m.niveau].filter(Boolean).join(', '))}</p>
-        <p class="disc">${esc(m.discipline)}</p><p>${esc(m.resume)}</p></div>
-    </article>`).join('');
+        <p class="disc">${esc(m.discipline)}</p><p class="member-resume">${esc(m.resume)}</p></div>
+    </article>`;
+  const groupe = (titre, membres) => (membres || []).length ? `
+    <section class="team-group">
+      <h2>${titre}</h2>
+      <div class="team">${membres.map(fiche).join('')}</div>
+    </section>` : '';
+  $('team').innerHTML = groupe('Les professeurs', d.membres);
+}
+
+async function pageMentions() {
+  fillTexts(await loadJSON('mentions'));
 }
 
 async function pageResultats() {
@@ -400,7 +418,7 @@ async function pageBoutique(site) {
 
 // ===== Démarrage =====
 layout();
-const pages = { accueil: pageAccueil, club: pageClub, equipe: pageEquipe, resultats: pageResultats, inscription: pageInscription, revisions: pageRevisions, boutique: pageBoutique };
+const pages = { accueil: pageAccueil, club: pageClub, equipe: pageEquipe, mentions: pageMentions, resultats: pageResultats, inscription: pageInscription, revisions: pageRevisions, boutique: pageBoutique };
 loadJSON('site')
   .then(site => { footer(site); return pages[page]?.(site); })
   .catch(err => console.error('Chargement du contenu impossible :', err))
