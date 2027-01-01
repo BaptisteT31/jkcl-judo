@@ -1,0 +1,26 @@
+{
+  "titre": "Le bureau",
+  "postes": [
+    {
+      "nom": "Présidence",
+      "personnes": [
+        { "nom": "Thierry Meersman", "telephone": "", "detail": "" },
+        { "nom": "", "telephone": "", "detail": "" }
+      ]
+    },
+    {
+      "nom": "Secrétariat & communication",
+      "personnes": [
+        { "nom": "Stéphan Abecassis", "telephone": "", "detail": "" },
+        { "nom": "", "telephone": "", "detail": "" }
+      ]
+    },
+    {
+      "nom": "Trésorerie",
+      "personnes": [
+        { "nom": "Florence Carriere", "telephone": "", "detail": "" },
+        { "nom": "", "telephone": "", "detail": "" }
+      ]
+    }
+  ]
+}

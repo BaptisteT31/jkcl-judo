@@ -133,6 +133,17 @@ a.new:hover h3 { color: var(--red); }
 .g-wide { grid-column: span 2; }
 .g-tall { grid-row: span 2; }
 
+/* ===== Bureau ===== */
+.bureau-postes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1.2rem; }
+.bureau-poste { background: var(--panel); border-top: 4px solid var(--red); border-radius: var(--r); padding: 1.4rem; }
+.bureau-poste h3 { color: var(--red); margin-bottom: 1rem; text-transform: uppercase; }
+.bureau-personnes { display: grid; gap: 1rem; }
+.bureau-personne + .bureau-personne { border-top: 1px solid var(--line); padding-top: 1rem; }
+.bureau-personne strong { display: block; font: 700 1.15rem/1.3 var(--display); }
+.bureau-personne p { color: var(--muted); margin-top: .35rem; }
+.bureau-personne a { display: inline-block; margin-top: .45rem; color: var(--red); font-weight: 700; }
+.bureau-personne a:hover { text-decoration: underline; }
+
 /* ===== Vidéos ===== */
 .videos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 1.2rem; }
 .video { position: relative; aspect-ratio: 16/9; border: 0; border-radius: var(--r); overflow: hidden; background: var(--panel); }

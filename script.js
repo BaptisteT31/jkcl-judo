@@ -162,13 +162,36 @@ function choixPlanning() {
   boutons.forEach(b => b.addEventListener('click', () => montrer(b.dataset.p)));
 }
 
+function renderBureau(d) {
+  const postes = (d.postes || []).map(p => ({
+    nom: p.nom || '',
+    personnes: (p.personnes || []).filter(x => String(x.nom || '').trim())
+  })).filter(p => p.personnes.length);
+  $('bureauTitre').textContent = d.titre || 'Le bureau';
+  $('bureau').hidden = !postes.length;
+  $('bureauPostes').innerHTML = postes.map(p => `
+    <article class="bureau-poste">
+      <h3>${esc(p.nom)}</h3>
+      <div class="bureau-personnes">${p.personnes.map(x => `
+        <div class="bureau-personne">
+          <strong>${esc(x.nom)}</strong>
+          ${x.detail ? `<p>${esc(x.detail)}</p>` : ''}
+          ${x.telephone ? `<a href="${telHref(x.telephone)}">${esc(x.telephone)}</a>` : ''}
+        </div>`).join('')}</div>
+    </article>`).join('');
+}
+
 // ===== Pages =====
 async function pageAccueil(site) {
-  const [a, planning, compets, actus] = await Promise.all(['accueil', 'planning', 'competitions', 'actualites'].map(loadJSON));
+  const [a, planning, compets, actus, bureau] = await Promise.all([
+    ...['accueil', 'planning', 'competitions', 'actualites'].map(loadJSON),
+    loadJSON('bureau').catch(() => ({}))
+  ]);
   fillTexts(a);
   renderPlanning(planning);
   renderCompetitions(compets);
   choixPlanning();
+  renderBureau(bureau);
 
   // Diaporama : change de photo toutes les 10 s
   $('heroImgs').innerHTML = (a.photos_accueil || []).map((p, i) =>
